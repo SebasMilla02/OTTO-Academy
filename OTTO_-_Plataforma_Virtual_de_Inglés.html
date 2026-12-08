@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OTTO | Academia Virtual de Inglés</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fuente Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Iconos Phosphor -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              800: '#143263',
+              850: '#0E2852',
+              900: '#0A2249',
+              950: '#061530',
+            },
+            ottoRed: {
+              500: '#DC2626',
+              600: '#C81E2B',
+              700: '#A31621',
+            },
+            ice: {
+              50: '#F8FAFC',
+              100: '#F1F5F9',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F8FAFC;
+      color: #0A2249;
+    }
+    .fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0A2249;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-navy-900 selection:text-white">
+
+  <!-- BARRA DE NAVEGACIÓN SUPERIOR -->
+  <header class="bg-navy-900 text-white sticky top-0 z-40 shadow-md border-b-2 border-ottoRed-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo Oficial Moderno OTTO -->
+        <div class="flex items-center">
+          <div class="flex items-center bg-white px-3.5 py-2 rounded-2xl shadow-md border border-slate-200">
+            <svg class="h-10 w-auto" viewBox="0 0 215 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="OTTO">
+              <polygon points="34,4 58,11 34,19 10,11" fill="#0A2249" stroke="#0A2249" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M21 15V21.5C21 24.5 47 24.5 47 21.5V15" fill="#0A2249"/>
+              <path d="M34 11.5L15 17.5V31" stroke="#C81E2B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12.5 31H17.5L19 41H11L12.5 31Z" fill="#C81E2B"/>
+              <circle cx="35" cy="43" r="16" stroke="#0A2249" stroke-width="9.5"/>
+              <rect x="57" y="23.5" width="33" height="9" rx="2.5" fill="#0A2249"/>
+              <rect x="68.5" y="26" width="10" height="36" rx="2.5" fill="#0A2249"/>
+              <rect x="95" y="23.5" width="33" height="9" rx="2.5" fill="#0A2249"/>
+              <rect x="106.5" y="26" width="10" height="36" rx="2.5" fill="#0A2249"/>
+              <g>
+                <defs>
+                  <clipPath id="uk-bubble-clip">
+                    <circle cx="156" cy="42" r="14.5"/>
+                  </clipPath>
+                </defs>
+                <g clip-path="url(#uk-bubble-clip)">
+                  <rect x="140" y="26" width="32" height="32" fill="#0A2249"/>
+                  <path d="M140 26L172 58M172 26L140 58" stroke="#FFFFFF" stroke-width="5.5"/>
+                  <path d="M140 26L172 58M172 26L140 58" stroke="#C81E2B" stroke-width="2.5"/>
+                  <path d="M156 26V58M140 42H172" stroke="#FFFFFF" stroke-width="8"/>
+                  <path d="M156 26V58M140 42H172" stroke="#C81E2B" stroke-width="4.8"/>
+                </g>
+                <path d="M156 23.5C145.783 23.5 137.5 31.7827 137.5 42C137.5 45.65 138.56 49.05 140.39 51.92L136.5 60.5L145.6 57.28C148.62 59.31 152.18 60.5 156 60.5C166.217 60.5 174.5 52.2173 174.5 42C174.5 31.7827 166.217 23.5 156 23.5Z" stroke="#0A2249" stroke-width="4.5" stroke-linejoin="round"/>
+              </g>
+              <line x1="181" y1="24" x2="188" y2="16" stroke="#0A2249" stroke-width="3.5" stroke-linecap="round"/>
+              <line x1="184" y1="32" x2="195" y2="28" stroke="#0A2249" stroke-width="3.5" stroke-linecap="round"/>
+              <line x1="184" y1="40" x2="195" y2="41" stroke="#0A2249" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+            <div class="hidden sm:block ml-2.5 pl-2.5 border-l border-slate-200">
+              <span class="text-[11px] font-extrabold text-navy-900 italic block leading-tight">Dream it. Learn it. <span class="text-ottoRed-600">Speak it.</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles de Usuario -->
+        <div class="flex items-center space-x-3" id="header-user-controls"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BANNER DE ESTADO / PROGRESO GLOBAL DEL ALUMNO -->
+  <section class="bg-gradient-to-br from-navy-900 via-navy-850 to-navy-950 text-white border-b-4 border-ottoRed-600">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/20 text-xs text-white font-semibold mb-2.5">
+            <i class="ph-fill ph-graduation-cap text-ottoRed-500"></i>
+            <span>Dream it. Learn it. Speak it. • Programa Integral +18 Años & Taller</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight" id="welcome-title">
+            OTTO • Aula Virtual y Malla Curricular
+          </h1>
+          <p class="text-slate-200 text-sm mt-1.5 max-w-2xl" id="welcome-subtitle">
+            Programa completo de 60 sesiones estructurado en Taller, Básico, Intermedio, Avanzado y Corporativo con registro personalizado de progreso y apuntes por correo.
+          </p>
+        </div>
+
+        <div class="bg-navy-950/90 border border-navy-800 rounded-2xl p-4 sm:p-5 min-w-[290px] sm:min-w-[350px] shadow-xl">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-300">Progreso Total en OTTO</span>
+            <span class="text-sm font-extrabold text-white" id="global-progress-text">0 / 60 Sesiones (0%)</span>
+          </div>
+          <div class="w-full bg-navy-800 rounded-full h-3 overflow-hidden border border-navy-800">
+            <div id="global-progress-bar" class="bg-gradient-to-r from-ottoRed-600 via-red-500 to-white h-3 rounded-full transition-all duration-500" style="width: 0%"></div>
+          </div>
+          <div class="flex justify-between items-center mt-3 pt-2 border-t border-navy-800 text-xs text-slate-300">
+            <span id="current-user-badge" class="truncate max-w-[200px]">Modo Invitado (No guardado)</span>
+            <button type="button" onclick="window.exportUserProgress()" id="btn-export-progress" class="hidden text-white hover:text-ottoRed-500 font-semibold inline-flex items-center gap-1 transition">
+              <i class="ph ph-download-simple"></i> Respaldar JSON
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+    <!-- AVISO PARA INVITADOS -->
+    <div id="guest-alert" class="mb-6 bg-white border-l-4 border-ottoRed-600 border-y border-r border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+      <div class="flex items-start space-x-3">
+        <div class="p-2.5 bg-navy-900 text-white rounded-xl mt-0.5">
+          <i class="ph-fill ph-chat-circle-dots text-xl text-ottoRed-500"></i>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-navy-900">Registra tu correo en OTTO para guardar tu historial de clases y apuntes</h3>
+          <p class="text-xs text-slate-600 mt-0.5">
+            Actualmente estás explorando la malla como invitado. Inicia sesión con tu correo electrónico (o usa el acceso rápido) para grabar sesiones completadas y apuntes personales.
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+        <button type="button" onclick="window.quickDemoLogin()" class="px-3.5 py-2 text-xs font-bold rounded-xl bg-ice-100 border border-slate-300 text-navy-900 hover:bg-slate-200 transition whitespace-nowrap">
+          Acceso Rápido Demo
+        </button>
+        <button type="button" onclick="window.openAuthModal('login')" class="px-4 py-2 text-xs font-bold rounded-xl bg-ottoRed-600 text-white hover:bg-ottoRed-700 transition whitespace-nowrap shadow-sm">
+          Iniciar Sesión / Registro
+        </button>
+      </div>
+    </div>
+
+    <!-- REFERENCIA ACADÉMICA -->
+    <div class="mb-6 bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center font-bold flex-shrink-0 shadow-sm">
+            <i class="ph-fill ph-graduation-cap text-xl text-ottoRed-500"></i>
+          </span>
+          <div>
+            <h2 class="text-sm font-extrabold text-navy-900">Estructura Curricular OTTO: Taller Práctico & Ciclos Progresivos</h2>
+            <p class="text-xs text-slate-600">Incluye el programa completo del <strong>Taller (12 Unidades prácticas comunicativas)</strong> más los niveles Básico, Intermedio, Avanzado y Corporativo.</p>
+          </div>
+        </div>
+        <button type="button" onclick="window.toggleBenchmarkModal()" class="text-xs font-bold text-white bg-navy-900 hover:bg-navy-800 px-4 py-2.5 rounded-xl transition self-start md:self-auto inline-flex items-center gap-1.5 whitespace-nowrap shadow-sm">
+          <i class="ph ph-table text-ottoRed-500"></i> Ver Tabla Curricular
+        </button>
+      </div>
+    </div>
+
+    <!-- PESTAÑAS DE NIVELES DE LA MALLA CURRICULAR -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-8" id="level-tabs"></div>
+
+    <!-- CABECERA DEL NIVEL ACTIVO -->
+    <div id="active-level-header" class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 mb-6 shadow-sm"></div>
+
+    <!-- FILTRO POR SUB-CICLO DENTRO DEL NIVEL -->
+    <div id="subcycle-filter-bar" class="flex flex-wrap items-center gap-2 mb-6"></div>
+
+    <!-- GRILLA DE SESIONES DE CLASE DEL NIVEL -->
+    <div id="sessions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-900 text-slate-300 border-t-4 border-ottoRed-600 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
+      <div class="flex items-center gap-2">
+        <span class="font-black text-white text-sm tracking-wide">OTTO</span>
+        <span class="text-slate-300 font-semibold italic">• Dream it. Learn it. <span class="text-ottoRed-500">Speak it.</span></span>
+      </div>
+      <div class="text-slate-400">
+        60 Sesiones Estructuradas (Taller + 4 Niveles) • Progreso guardado por correo electrónico.
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: INICIO DE SESIÓN / REGISTRO POR CORREO ELECTRÓNICO -->
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200 fade-in">
+      <div class="bg-navy-900 px-6 py-5 text-white flex justify-between items-center border-b-2 border-ottoRed-600">
+        <div>
+          <div class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-widest text-white mb-0.5">
+            <i class="ph-fill ph-graduation-cap text-ottoRed-500"></i>
+            <span>OTTO</span>
+          </div>
+          <h3 class="text-lg font-bold" id="auth-modal-title">Acceso de Estudiantes</h3>
+          <p class="text-xs text-slate-300 mt-0.5">Tu correo electrónico guarda tu avance por ciclo y sesión</p>
+        </div>
+        <button type="button" onclick="window.closeAuthModal()" class="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-navy-800 transition">
+          <i class="ph ph-x text-xl"></i>
+        </button>
+      </div>
+
+      <div class="flex border-b border-slate-200 bg-ice-50">
+        <button type="button" id="tab-login" onclick="window.switchAuthMode('login')" class="flex-1 py-3 text-sm font-bold text-navy-900 border-b-2 border-ottoRed-600 bg-white transition">
+          Iniciar Sesión
+        </button>
+        <button type="button" id="tab-register" onclick="window.switchAuthMode('register')" class="flex-1 py-3 text-sm font-medium text-slate-500 hover:text-navy-900 transition">
+          Crear Cuenta Nueva
+        </button>
+      </div>
+
+      <form id="auth-form" onsubmit="window.handleAuthSubmit(event)" class="p-6 space-y-4">
+        <div id="auth-error-box" class="hidden p-3 rounded-xl bg-red-50 border border-red-200 text-xs text-ottoRed-700 font-semibold"></div>
+
+        <div id="field-fullname" class="hidden">
+          <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Nombre Completo</label>
+          <input type="text" id="input-fullname" placeholder="Ej. Carlos Mendoza" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900 focus:border-transparent" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Correo Electrónico (Usuario)</label>
+          <input type="email" id="input-email" required placeholder="tu.correo@dominio.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900 focus:border-transparent" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-navy-900 uppercase tracking-wider mb-1.5">Contraseña</label>
+          <input type="password" id="input-password" required minlength="4" placeholder="Mínimo 4 caracteres" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900 focus:border-transparent" />
+        </div>
+
+        <div id="field-age-check" class="hidden flex items-start gap-2 pt-1">
+          <input type="checkbox" id="input-adult" class="mt-0.5 rounded border-slate-300 text-navy-900 focus:ring-navy-900" />
+          <label for="input-adult" class="text-xs text-slate-600">Confirmo que soy mayor de 18 años (Programa exclusivo para adultos y profesionales).</label>
+        </div>
+
+        <button type="submit" id="auth-submit-btn" class="w-full py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm shadow-md transition">
+          Ingresar a mi Aula Virtual
+        </button>
+
+        <div class="pt-2 border-t border-slate-100 text-center">
+          <button type="button" onclick="window.quickDemoLogin()" class="text-xs font-bold text-ottoRed-600 hover:underline">
+            O ingresar con cuenta de prueba (alumno@ejemplo.com)
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 2: DETALLE DE SESIÓN VIRTUAL -->
+  <div id="session-modal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl border border-slate-200 my-8 fade-in">
+      <div id="session-modal-header" class="bg-navy-900 text-white px-6 py-5 flex justify-between items-start gap-4 border-b-2 border-ottoRed-600"></div>
+      <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto" id="session-modal-body"></div>
+      <div class="bg-ice-50 px-6 py-4 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-3" id="session-modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: TABLA DETALLADA DE CICLOS Y TALLER -->
+  <div id="benchmark-modal" class="fixed inset-0 z-50 hidden bg-navy-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-5xl w-full overflow-hidden shadow-2xl border border-slate-200 my-8 fade-in">
+      <div class="bg-navy-900 text-white px-6 py-5 flex justify-between items-center border-b-2 border-ottoRed-600">
+        <div>
+          <h3 class="text-lg font-bold">Malla Curricular Detallada: OTTO</h3>
+          <p class="text-xs text-slate-300 mt-0.5">Correspondencia por Taller Práctico, Niveles MCER y Objetivos Comunicativos</p>
+        </div>
+        <button type="button" onclick="window.toggleBenchmarkModal()" class="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-navy-800 transition">
+          <i class="ph ph-x text-xl"></i>
+        </button>
+      </div>
+      <div class="p-6 overflow-x-auto max-h-[75vh]">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-navy-900 text-white border-b border-slate-300">
+              <th class="p-3 font-bold rounded-tl-xl">Nivel / Etapa OTTO</th>
+              <th class="p-3 font-bold">Modalidad / Ciclos</th>
+              <th class="p-3 font-bold">Texto Base & MCER</th>
+              <th class="p-3 font-bold">Unidades & Contenidos Clave</th>
+              <th class="p-3 font-bold rounded-tr-xl">Evaluación & Hito</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-700">
+            <tr class="bg-red-50/40">
+              <td class="p-3 font-extrabold text-navy-900 align-top">0. Taller<br><span class="text-xs font-semibold text-ottoRed-600">Sesiones T01–T12</span></td>
+              <td class="p-3 align-top"><strong>Taller Integral de Inglés</strong><br>(Módulos I, II y III)</td>
+              <td class="p-3 align-top"><span class="px-2 py-0.5 rounded bg-navy-900 text-white font-bold">MCER A1 – A1+</span><br>World English Intro (3rd Ed.) • National Geographic Learning</td>
+              <td class="p-3 align-top">• Units 1–12: Friends & Family, Jobs, Houses, Possessions, Daily Activities, Getting Around, Free Time, Clothes, Food, Health, Making Plans, On the Move.<br>• Incluye proyectos <strong>TED Talks & Video Journal</strong> en cada unidad.</td>
+              <td class="p-3 align-top">Goal Checks prácticos por unidad + Proyecto Final de Taller</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-extrabold text-navy-900 align-top">1. Básico<br><span class="text-xs font-normal text-slate-500">Sesiones 01–12</span></td>
+              <td class="p-3 align-top"><strong>Básico 1 a Básico 4</strong> (A1)<br><strong>Básico 5 a Básico 8</strong> (A2)</td>
+              <td class="p-3 align-top"><span class="px-2 py-0.5 rounded bg-blue-100 text-navy-900 font-semibold">MCER A1 – A2</span><br>Empower Starter & A2 Elementary (Units 1–12)</td>
+              <td class="p-3 align-top">• To be, Present Simple & Continuous, Past Simple, Going to, Countable/Uncountable, Comparatives/Superlatives, Present Perfect.<br>• Everyday English: Asking for info, ordering meals, directions, phone messages, shopping.</td>
+              <td class="p-3 align-top">Unit Progress Tests + Preparación <strong>Cambridge A2 Key (KET)</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 font-extrabold text-navy-900 align-top">2. Intermedio<br><span class="text-xs font-normal text-slate-500">Sesiones 13–24</span></td>
+              <td class="p-3 align-top"><strong>Intermedio 1 a Intermedio 4</strong> (B1)<br><strong>Intermedio 5 a Intermedio 8</strong> (B1+/B2)</td>
+              <td class="p-3 align-top"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-900 font-semibold">MCER B1 – B2</span><br>Empower B1 Pre-Intermediate & B1+ Intermediate (Units 1–12)</td>
+              <td class="p-3 align-top">• Question forms, Past Continuous, Present Perfect (already/yet/for/since), Modals (must/have to/might), First & Second Conditionals, Used to, Passive Voice, Reported Speech.<br>• Skills for Writing: Blog posts, job applications, advice emails, reviews.</td>
+              <td class="p-3 align-top">Mid/End-of-Course Competency Tests + <strong>Cambridge B1 Preliminary (PET)</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 font-extrabold text-navy-900 align-top">3. Avanzado<br><span class="text-xs font-normal text-slate-500">Sesiones 25–36</span></td>
+              <td class="p-3 align-top"><strong>Avanzado 1 a Avanzado 3</strong> (B2+)<br><strong>Avanzado 4 a Avanzado 6</strong> (C1)</td>
+              <td class="p-3 align-top"><span class="px-2 py-0.5 rounded bg-red-100 text-ottoRed-700 font-semibold">MCER B2+ – C1</span><br>Empower B2 Upper-Intermediate & C1 Advanced</td>
+              <td class="p-3 align-top">• Narrative tenses, Future Continuous/Perfect, Mixed Conditionals, Modals of deduction in the past, Inversion, Cleft sentences, Participle clauses, Nominalisation.<br>• Academic & Critical Writing: Essays, critical reviews, formal proposals.</td>
+              <td class="p-3 align-top">Preparación <strong>Cambridge B2 First (FCE)</strong> & <strong>C1 Advanced (CAE) / IELTS</strong></td>
+            </tr>
+            <tr class="bg-ice-100/70">
+              <td class="p-3 font-extrabold text-navy-900 align-top">4. Corporativo<br><span class="text-xs font-normal text-slate-500">Sesiones 37–48</span></td>
+              <td class="p-3 align-top"><strong>Inglés para Negocios & Alta Dirección</strong><br>(Post-Avanzado / Ejecutivo)</td>
+              <td class="p-3 align-top"><span class="px-2 py-0.5 rounded bg-navy-900 text-white font-semibold">MCER B2+ – C1+</span><br>Cambridge Business Advantage / BEC Higher</td>
+              <td class="p-3 align-top">• Chairing international meetings, B2B Negotiations (BATNA), Financial reporting & KPIs, Cross-cultural leadership, Executive Pitching, Crisis & Stakeholder Communication.</td>
+              <td class="p-3 align-top">Proyecto Ejecutivo Final + Estándar <strong>Cambridge BEC Higher</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="bg-ice-50 px-6 py-3.5 border-t border-slate-200 flex justify-end">
+        <button type="button" onclick="window.toggleBenchmarkModal()" class="px-4 py-2 bg-navy-900 text-white text-xs font-bold rounded-xl hover:bg-navy-800 transition">
+          Cerrar Tabla Curricular
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICACIÓN TOAST FLOTANTE -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- LÓGICA DE LA APLICACIÓN (60 SESIONES DETALLADAS EN OTTO) -->
+  <script>
+    const CURRICULUM_DATA = [
+      // =====================================================================
+      // ETAPA 0: TALLER (WORLD ENGLISH INTRO 3RD ED. - NGL)
+      // =====================================================================
+      {
+        id: 'taller',
+        number: 0,
+        shortName: 'Taller',
+        title: 'Taller Práctico de Inglés: World English Intro (3rd Ed. • National Geographic Learning)',
+        cefr: 'MCER A1 – A1+ • Taller Comunicativo Integral',
+        institutionsRef: 'Taller OTTO • Basado en World English Intro (Units 1–12)',
+        badgeBg: 'bg-ottoRed-600 text-white',
+        description: 'Taller práctico basado íntegramente en las 12 unidades de "World English Intro (Third Edition - National Geographic Learning / TED Talks)". Desarrolla comunicación real desde el primer día con Goal Checks interactivos, gramática aplicada, pronunciación, lectura global y Video Journals.',
+        subcycles: ['Todos', 'Módulo I (Units 1–4)', 'Módulo II (Units 5–8)', 'Módulo III (Units 9–12)'],
+        sessions: [
+          {
+            id: 'T01', num: 1, pucpCycle: 'Módulo I (Units 1–4)', unitRef: 'Unit 1: Friends and Family (pp. 2–15)',
+            title: 'Presentaciones, Deletreo, Descripción Física y Familia',
+            cefr: 'A1 • 60 min Taller',
+            objective: 'Conocer y presentar personas (formal/informal), deletrear nombres usando el alfabeto, describir apariencia física y presentar el árbol familiar.',
+            grammar: 'Present tense of be (I’m, you’re, he’s/she’s, we’re, they’re); Possessive adjectives (my, your, his, her, their); Be + Adjective; Questions with be & Short answers.',
+            vocabulary: 'Greetings & introductions; The alphabet & spelling; Adjectives to describe people (young/old, tall/short, single/married, hair); Family members.',
+            everydayEnglish: 'Pronunciation: The Alphabet (A as in apple, T as in teacher). Real Language: Formal vs. Informal greetings & Titles (Mr., Ms., Mrs., Miss).',
+            writingTask: 'Writing Skill: Capital Letters (titles, names, countries, cities, nationalities, months) + Personal Information Profile.',
+            activity: 'Reading: "A Family of Explorers" (Dr. Mary Droser) + Video Journal: TED Talk "My Name" (Taiye Selasi).'
+          },
+          {
+            id: 'T02', num: 2, pucpCycle: 'Módulo I (Units 1–4)', unitRef: 'Unit 2: Jobs around the World (pp. 16–29)',
+            title: 'Ocupaciones Globales, Números, Ciudades y Entrevistas',
+            cefr: 'A1 • 60 min Taller',
+            objective: 'Identificar y preguntar por profesiones, dominar los números del 0 al 101, ubicar ciudades/países/continentes y comparar empleos.',
+            grammar: 'Negative present of be (isn’t / aren’t); Indefinite articles (a / an); Be + Adjective + Noun (Russia is a big country; Paris is a beautiful city).',
+            vocabulary: 'Jobs (architect, artist, banker, chef, doctor, engineer, taxi driver, teacher, baker, ocean diver); Numbers (0–101); Cities, countries & continents.',
+            everydayEnglish: 'Pronunciation: Stress in "teen" (16) vs. "ten" (60) numbers. Real Language: Showing surprise (Really? Amazing! Wow!) & Saying where you are from.',
+            writingTask: 'Writing Skill: Punctuation Marks (period, question mark, apostrophe, comma, exclamation mark) + Written Interview.',
+            activity: 'Reading: "Women at Work" (Alison Wright) + Video Journal: "A Contact Job" (Okotanpe in Tokyo, Japan).'
+          },
+          {
+            id: 'T03', num: 3, pucpCycle: 'Módulo I (Units 1–4)', unitRef: 'Unit 3: Houses and Apartments (pp. 30–43)',
+            title: 'Vivienda, Mobiliario, Ubicación de Objetos y Opiniones',
+            cefr: 'A1 • 60 min Taller',
+            objective: 'Describir habitaciones de casas y departamentos, comparar viviendas, indicar la ubicación exacta de objetos y dar opiniones sobre espacios.',
+            grammar: 'There is / There are (statements, questions & short answers); Singular & Plural nouns (-s); Prepositions of place (in, on, next to, between, under).',
+            vocabulary: 'Places in a home (balcony, bathroom, bedroom, closet, dining room, hall, kitchen, living room, roof, stairs, elevator); Furniture & household objects.',
+            everydayEnglish: 'Pronunciation: Syllables & stressed syllables (house, bedroom, apartment, elevator). Speaking Strategy: Talking about location (here / there).',
+            writingTask: 'Writing Skill: Using "and" to connect adjectives, nouns and sentences + Home Description (50–60 words).',
+            activity: 'Reading: "Home Sweet Home?" (Mars simulation house in Hawaii) + Video Journal: "A Day in the Life of a Lighthouse Keeper" (Cabo Polonio, Uruguay).'
+          },
+          {
+            id: 'T04', num: 4, pucpCycle: 'Módulo I (Units 1–4)', unitRef: 'Unit 4: Possessions (pp. 44–57)',
+            title: 'Posesiones Personales, Objetos Especiales y Comparación',
+            cefr: 'A1 • 60 min Taller',
+            objective: 'Preguntar por pertenencias cercanas y lejanas, presentar un objeto especial, hablar de lo que tenemos y agradecer un regalo.',
+            grammar: 'Demonstratives (this, that, these, those); Possession (Possessive adjectives & Possessive ’s); Have / Has (statements, negatives, Yes/No questions).',
+            vocabulary: 'Personal possessions (backpack, bus pass, headphones, keys, makeup, notebook, sunglasses, wallet, water bottle); Opinion adjectives (useful/useless, tidy/messy, interesting/boring).',
+            everydayEnglish: 'Pronunciation: /i/ vs. /ɪ/ sounds (these/this, eats/its, he’s/his, leave/live). Speaking Strategy: Checking answers (Are they? Are you sure?).',
+            writingTask: 'Writing Skill: Short Emails and Messages (Start, Thanks, Finish) + Thank-you email for a birthday gift.',
+            activity: 'Reading: "Marie Kondo" & "My Room" (John Thackwray) + Video Journal: "Tyler Bikes Across America".'
+          },
+          {
+            id: 'T05', num: 5, pucpCycle: 'Módulo II (Units 5–8)', unitRef: 'Unit 5: Daily Activities (pp. 58–71)',
+            title: 'Hora, Rutinas Diarias, Vida Académica/Laboral y Reportes',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Decir la hora, comparar rutinas diarias y tiempos de traslado (commute), hablar de actividades en estudio/trabajo y dar instrucciones.',
+            grammar: 'Simple Present (statements, negatives, What time...? & Yes/No questions); Adverbs of frequency (always, sometimes, never); Imperatives (Do / Don’t).',
+            vocabulary: 'Daily routines (get up, take a shower, have breakfast/lunch/dinner, commute, go to bed); Telling time (o’clock, quarter after/to, half past); Work & school activities.',
+            everydayEnglish: 'Pronunciation: Falling intonation on statements and information questions. Real Language: go to work/school vs. go home.',
+            writingTask: 'Writing Skill: Lists and Notes using Imperatives and bullet points + Daily To-Do List & Screen-Free Advice.',
+            activity: 'Reading: "Screen Time" (Adam Alter’s 24-hour chart) + Video Journal: "Around the World in 24 Hours".'
+          },
+          {
+            id: 'T06', num: 6, pucpCycle: 'Módulo II (Units 5–8)', unitRef: 'Unit 6: Getting Around (pp. 72–85)',
+            title: 'Direcciones Urbanas, Transporte y Consejos para Viajeros',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Pedir y dar direcciones en un mapa urbano, diseñar un tour turístico, comparar medios de transporte y expresar obligaciones al viajar.',
+            grammar: 'Prepositions of place (on the corner of, across from, between, at, near) & movement (go into/out of, walk up/down, go across); Have to / Has to (obligation).',
+            vocabulary: 'Places around a town/city (bus/train station, museum, library, bank, post office, tourist office); Ground transportation (subway, bus, taxi, rental car, train).',
+            everydayEnglish: 'Pronunciation: Rising intonation in Yes/No questions & falling in short answers. Speaking Strategy: Talking about times and costs.',
+            writingTask: 'Writing Skill: Connectors (and, but, because) + Reply message recommending places and transport in your city.',
+            activity: 'Reading: "A City that Bans Cars on Sundays" (Ciclovía in Bogotá) + Video Journal: "Star Wars on the Subway" (Improv Everywhere).'
+          },
+          {
+            id: 'T07', num: 7, pucpCycle: 'Módulo II (Units 5–8)', unitRef: 'Unit 7: Free Time (pp. 86–99)',
+            title: 'Actividades en Progreso, Llamadas Telefónicas y Habilidades',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Identificar acciones que ocurren ahora mismo, sostener llamadas telefónicas, hablar de deportes y habilidades, y explicar reglas de juego.',
+            grammar: 'Present Continuous (statements, Yes/No & Wh- questions) vs. Simple Present; Can / Can’t for ability.',
+            vocabulary: 'Free-time activities (cook dinner, play the guitar, listen to music, watch TV); Sports (play soccer/basketball/tennis vs. go swimming/running/skiing).',
+            everydayEnglish: 'Pronunciation: Connected speech (Can_I call you back?, speak_up). Real Language: Telephone expressions (Who’s calling, please? Sorry, I’m busy).',
+            writingTask: 'Writing Skill: Question Forms (Simple present, Present continuous, Questions with can) + Job Application Form.',
+            activity: 'Reading: "Hybrid Sports" (Football tennis, Chess boxing, Joggling) + Video Journal: "Danny’s Challenge" (Danny MacAskill).'
+          },
+          {
+            id: 'T08', num: 8, pucpCycle: 'Módulo II (Units 5–8)', unitRef: 'Unit 8: Clothes (pp. 100–113)',
+            title: 'Vestimenta, Colores, Compras y Preferencias Personales',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Describir prendas de vestir y colores, realizar pedidos corteses en tiendas de ropa y expresar gustos y preferencias.',
+            grammar: 'Can / Could for polite requests (Can I try on these shoes? Could you bring a larger size?); Object pronouns (me, you, him, her, it, us, them).',
+            vocabulary: 'Colors; Clothes and accessories (shirt, jacket, shoes, dress, jeans, sweater, hat); Likes and dislikes.',
+            everydayEnglish: 'Pronunciation: "Could you" connected reduction. Shopping phrases: asking for sizes, prices and fitting rooms.',
+            writingTask: 'Writing Skill: Writing structured Paragraphs about your favorite clothes and personal style.',
+            activity: 'Reading: "What Does the Color of Your Clothes Say about You?" + Video Journal: "A Dress with a Story" (Sardinia, Italy).'
+          },
+          {
+            id: 'T09', num: 9, pucpCycle: 'Módulo III (Units 9–12)', unitRef: 'Unit 9: Food (pp. 114–127)',
+            title: 'Alimentación, Compras para Eventos y Guías Prácticas',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Ordenar comidas, planificar las compras de una fiesta, describir hábitos alimenticios y redactar listas de instrucciones ("How To").',
+            grammar: 'Some and Any (There’s some ice cream in the fridge); Count and Non-count nouns: How much / How many.',
+            vocabulary: 'Food items & Food groups; Meals (breakfast, lunch, dinner, snack); Containers and quantities (a bottle of, a box of, a bag of).',
+            everydayEnglish: 'Pronunciation: Reduced "and" in food pairs (bread and butter, fish and chips). Ordering a meal & confirming shopping lists.',
+            writingTask: 'Writing Skill: Giving Examples (for example, such as, like) + Writing a "How To" List.',
+            activity: 'Reading: "Food Waste" + Video Journal: "Berry Road Trip" (Farm to customer supply chain).'
+          },
+          {
+            id: 'T10', num: 10, pucpCycle: 'Módulo III (Units 9–12)', unitRef: 'Unit 10: Health (pp. 128–141)',
+            title: 'Salud, Síntomas, Remedios y Bienestar Integral',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Identificar partes del cuerpo, describir malestares físicos, dar consejos de salud y explicar hábitos para una vida larga y saludable.',
+            grammar: 'Review of Simple Present (My back hurts); Feel, Look + Adjective (John looks terrible. I feel sick); Should / Shouldn’t for advice.',
+            vocabulary: 'Parts of the body; Common illnesses and health problems (headache, fever, cough, stomachache, sore throat); Remedies.',
+            everydayEnglish: 'Pronunciation: Sound and spelling relationships in health vocabulary. Doctor-patient roleplay.',
+            writingTask: 'Writing Skill: Sequencing and Adding Information + Writing a Paragraph about Mental Health.',
+            activity: 'Reading: "A Life-Saving Delivery" + Video Journal: "What Makes You Happy?" (Costa Rica, Denmark, Singapore).'
+          },
+          {
+            id: 'T11', num: 11, pucpCycle: 'Módulo III (Units 9–12)', unitRef: 'Unit 11: Making Plans (pp. 142–155)',
+            title: 'Días Especiales, Festividades, Metas Futuras e Invitaciones',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Planificar días especiales, describir feriados nacionales, expresar planes futuros y deseos profesionales, y redactar invitaciones.',
+            grammar: 'Be going to for future plans (What are you going to do?); Would like to for wishes (I would like to be a doctor).',
+            vocabulary: 'Special days and plans; Months of the year; Holidays and festivals; Professions.',
+            everydayEnglish: 'Pronunciation: Reduced form of "Be going to" ("gonna" in natural speech). Inviting people and accepting/declining.',
+            writingTask: 'Writing Skill: More Formal and Less Formal Writing + Writing an Event Invitation.',
+            activity: 'Reading: "Spring Festivals" + Video Journal: "Catching a Hummingbird" (Anand Varma).'
+          },
+          {
+            id: 'T12', num: 12, pucpCycle: 'Módulo III (Units 9–12)', unitRef: 'Unit 12: On the Move (pp. 156–169)',
+            title: 'Experiencias Pasadas, Vacaciones, Biografías y Cierre de Taller',
+            cefr: 'A1+ • 60 min Taller',
+            objective: 'Relatar eventos del pasado, hacer preguntas sobre experiencias pasadas, describir vacaciones y redactar una biografía breve.',
+            grammar: 'Simple Past (regular & irregular verbs: We went to the mountains; He moved from... to...); Simple Past Questions (Was he born...? Where did you live?).',
+            vocabulary: 'Verbs + Prepositions of movement (move from/to, go across/through); Going on vacation; Biographical milestones.',
+            everydayEnglish: 'Pronunciation: -ed endings (/t/, /d/, /ɪd/). Sharing travel stories and life timelines.',
+            writingTask: 'Writing Skill: Time Expressions and Linking Words + Writing a Short Biography (Proyecto Final del Taller).',
+            activity: 'Reading: "Humans and Animals on the Move" + Video Journal: "Leaving Antarctica" (Final Workshop Capstone).'
+          }
+        ]
+      },
+
+      // =====================================================================
+      // NIVEL 1: BÁSICO (BÁSICO 1 – BÁSICO 8 | EMPOWER A1–A2)
+      // =====================================================================
+      {
+        id: 'basico',
+        number: 1,
+        shortName: 'Nivel Básico (B1–B8)',
+        title: 'Nivel 1: Básico Integral (Ciclos Básico 1 – Básico 8)',
+        cefr: 'MCER A1 – A2 • Cambridge Empower Elementary',
+        institutionsRef: 'OTTO Básico: Ciclos B1 a B8 (12 Unidades / 12 Sesiones)',
+        badgeBg: 'bg-navy-900 text-white',
+        description: 'Progresión estructurada de Ciclos Básico 1 a Básico 8 (Cambridge Empower A2). Cubre las 12 unidades fundamentales: desde presentaciones y rutinas hasta experiencias pasadas, compras, viajes y planes futuros, integrando Everyday English y Skills for Writing en cada sesión.',
+        subcycles: ['Todos', 'Básico 1–2 (A1)', 'Básico 3–4 (A1+)', 'Básico 5–6 (A2)', 'Básico 7–8 (A2+)'],
+        sessions: [
+          {
+            id: 'S01', num: 1, pucpCycle: 'Básico 1–2 (A1)', unitRef: 'Unit 1: People',
+            title: 'Identidad, Nacionalidades y Perfil Personal',
+            cefr: 'A1 • 60 min Virtual',
+            objective: 'Presentarse, hablar sobre países y nacionalidades, describir la personalidad de conocidos y solicitar/dar información personal básica.',
+            grammar: 'Verb be (positive, negative, questions & short answers); possessive adjectives; wordpower: from.',
+            vocabulary: 'Countries and nationalities; personality adjectives (warm, kind, pleasant, quiet, brilliant); numbers & alphabet.',
+            everydayEnglish: '1C: Asking for and giving information; checking understanding (Sorry? So that’s...). Pronunciation: Syllables, word stress & /k/ sound.',
+            writingTask: '1D: Write an online profile using correct capital letters, apostrophes and punctuation.',
+            activity: 'Roleplay en recepción de gimnasio/instituto + redacción de perfil profesional inicial.'
+          },
+          {
+            id: 'S02', num: 2, pucpCycle: 'Básico 1–2 (A1)', unitRef: 'Unit 2: Work and Study',
+            title: 'Ocupaciones, Hábitos de Estudio y Gestión de Horarios',
+            cefr: 'A1 • 60 min Virtual',
+            objective: 'Describir trabajos y responsabilidades, hablar sobre hábitos de estudio, indicar la hora y pedir cosas con cortesía.',
+            grammar: 'Present simple (positive, negative, questions & short answers); third person -s endings; wordpower: work (in/for/as).',
+            vocabulary: 'Jobs (nurse, engineer, pilot, shop assistant, dentist); studying (term, timetable, marks, notes); telling the time.',
+            everydayEnglish: '2C: Asking for things and replying in a café/office; reacting to news (No problem, What a shame). Pronunciation: -s endings & "do you".',
+            writingTask: '2D: Complete an official course entry form with accurate spelling.',
+            activity: 'Entrevista sobre rutinas de estudio/trabajo y simulación de atención en cafetería.'
+          },
+          {
+            id: 'S03', num: 3, pucpCycle: 'Básico 1–2 (A1)', unitRef: 'Unit 3: Daily Life',
+            title: 'Rutinas Diarias, Tecnología y Coordinación de Citas',
+            cefr: 'A1+ • 60 min Virtual',
+            objective: 'Expresar frecuencia en rutinas cotidianas, hablar sobre dispositivos tecnológicos y coordinar encuentros o salidas.',
+            grammar: 'Position of adverbs of frequency (always, usually, often, sometimes, never); have got / haven’t got; prepositions of time (at, in, on).',
+            vocabulary: 'Time expressions (once/twice a week); common verbs; technology & gadgets (smartphone, laptop, smartwatch, headphones).',
+            everydayEnglish: '3C: Making arrangements (Why don’t we...?, How about...?, Are you free...?); thinking about what to say (Let me see).',
+            writingTask: '3D: Write an informal email invitation and reply accepting or declining politely.',
+            activity: 'Planificación de agenda semanal y negociación de horarios entre colegas.'
+          },
+          {
+            id: 'S04', num: 4, pucpCycle: 'Básico 3–4 (A1+)', unitRef: 'Unit 4: Food',
+            title: 'Alimentación, Mercados y Atención en Restaurantes',
+            cefr: 'A1+ • 60 min Virtual',
+            objective: 'Identificar sustantivos contables e incontables, expresar cantidades, ordenar una comida en restaurante y explicar pasos de una receta.',
+            grammar: 'Countable and uncountable nouns; a/an, some, any; quantifiers (much, many, a lot of, a little, a few); wordpower: like.',
+            vocabulary: 'Food items (beans, lamb, mushrooms, pears, grapes); cooking verbs (fry, boil, grill, roast, bake); containers.',
+            everydayEnglish: '4C: Arriving at a restaurant & ordering a meal (I’d like..., I’ll have...); changing what you say (Maybe not, No, wait).',
+            writingTask: '4D: Write a blog post giving instructions using sequencers (First, Next, After that, Then, Finally).',
+            activity: 'Roleplay completo en restaurante ejecutivo y redacción de guía paso a paso.'
+          },
+          {
+            id: 'S05', num: 5, pucpCycle: 'Básico 3–4 (A1+)', unitRef: 'Unit 5: Places',
+            title: 'Ciudades, Vivienda, Mobiliario y Direcciones Urbanas',
+            cefr: 'A2 • 60 min Virtual',
+            objective: 'Describir ciudades y barrios, hablar sobre habitaciones y pertenencias en el hogar, y pedir o dar indicaciones viales.',
+            grammar: 'There is / there are (affirmative, negative, questions); possessive pronouns (mine, yours, his, hers, ours, theirs) & possessive ’s; prepositions of place.',
+            vocabulary: 'Places in a city (square, bridge, station, police station); furniture (wardrobe, chest of drawers, armchair, cooker, sink).',
+            everydayEnglish: '5C: Asking for and giving directions (Go straight on, Turn right into...); checking what other people say (Are you sure/certain?).',
+            writingTask: '5D: Write a description of your neighbourhood linking ideas with and, but and so.',
+            activity: 'Guía de navegación sobre mapa urbano y descripción de espacios de vivienda.'
+          },
+          {
+            id: 'S06', num: 6, pucpCycle: 'Básico 3–4 (A1+)', unitRef: 'Unit 6: Family',
+            title: 'Historia Familiar, Años, Fechas y Llamadas Telefónicas',
+            cefr: 'A2 • 60 min Virtual',
+            objective: 'Hablar sobre el árbol genealógico, relatar eventos pasados y pasatiempos de infancia, y dejar mensajes de voz telefónicos.',
+            grammar: 'Past simple: be (was/were); Past simple: positive (regular -ed endings & irregular verbs); wordpower: go (go home, go by bus, go for a swim).',
+            vocabulary: 'Family members (aunt, uncle, cousin, grandparents, grandchildren); years and dates; irregular past verbs.',
+            everydayEnglish: '6C: Leaving a voicemail message & asking for someone on the phone (Can you call me back?); asking someone to wait (Just a minute).',
+            writingTask: '6D: Write a short life story linking past events with in, when and time expressions + later.',
+            activity: 'Línea de tiempo biográfica y simulación de llamadas corporativas con buzón de voz.'
+          },
+          {
+            id: 'S07', num: 7, pucpCycle: 'Básico 5–6 (A2)', unitRef: 'Unit 7: Trips',
+            title: 'Viajes Pasados, Transporte Urbano y Disculpas Formales',
+            cefr: 'A2 • 60 min Virtual',
+            objective: 'Relatar experiencias de viaje en pasado (negaciones y preguntas), expresar preferencias sobre transporte y disculparse adecuadamente.',
+            grammar: 'Past simple: negative and questions (didn’t + base form, Did + subject + infinitive); love / like / don’t mind / hate + verb + -ing; wordpower: get.',
+            vocabulary: 'Transport (ferry, coach, tram, speedboat, scooter, cruise ship); transport adjectives (crowded, comfortable, dangerous, reliable).',
+            everydayEnglish: '7C: Saying excuse me and I’m sorry (I’m so/really sorry...); replying to apologies & showing interest.',
+            writingTask: '7D: Write an email about yourself to a homestay family linking ideas with after, when and while.',
+            activity: 'Debate sobre sistemas de transporte (Metro/Metropolitano) y resolución de incidentes en tren.'
+          },
+          {
+            id: 'S08', num: 8, pucpCycle: 'Básico 5–6 (A2)', unitRef: 'Unit 8: Fit and Healthy',
+            title: 'Deporte, Habilidades, Obligaciones y Consultas de Salud',
+            cefr: 'A2 • 60 min Virtual',
+            objective: 'Hablar sobre habilidades presentes y pasadas, expresar obligaciones o falta de necesidad, y describir síntomas físicos.',
+            grammar: 'can / can’t, could / couldn’t for ability; have to / don’t have to; wordpower: tell / say.',
+            vocabulary: 'Sport and exercise (yoga, cycling, badminton, skiing); parts of the body & appearance; health symptoms.',
+            everydayEnglish: '8C: Talking about health and how you feel; expressing sympathy (Oh dear, You poor thing, Poor you).',
+            writingTask: '8D: Write a short article about a free-time activity using however and adverbs of manner (-ly, fast, well).',
+            activity: 'Consulta médica simulada y redacción de artículo sobre bienestar y ejercicio.'
+          },
+          {
+            id: 'S09', num: 9, pucpCycle: 'Básico 5–6 (A2)', unitRef: 'Unit 9: Clothes and Shopping',
+            title: 'Compras, Vestimenta y Acciones en Progreso',
+            cefr: 'A2 • 60 min Virtual',
+            objective: 'Contrastar rutinas habituales con acciones que ocurren en el momento, describir vestimenta y realizar compras en tiendas.',
+            grammar: 'Present continuous vs. Present simple; wordpower: time (save time, spend time, waste time, find time).',
+            vocabulary: 'Shopping places (department store, chemist, cash machine); money and prices; clothes and accessories.',
+            everydayEnglish: '9C: Shopping for clothes (What size are you? Can I try them on?); saying something nice (It looks really good on you).',
+            writingTask: '9D: Write formal and informal thank-you emails (Dear Mr... / Regards vs. Hi... / Love).',
+            activity: 'Roleplay en tienda por departamentos y redacción de correos de agradecimiento formal e informal.'
+          },
+          {
+            id: 'S10', num: 10, pucpCycle: 'Básico 7–8 (A2+)', unitRef: 'Unit 10: Communication',
+            title: 'Comparaciones Tecnológicas, Idiomas y Solicitud de Ayuda',
+            cefr: 'A2+ • 60 min Virtual',
+            objective: 'Comparar dispositivos y servicios, hablar de récords mundiales e idiomas usando superlativos, y pedir asistencia técnica.',
+            grammar: 'Comparative adjectives (-er than / more... than / better / worse); Superlative adjectives (the -est / the most...); wordpower: most.',
+            vocabulary: 'IT collocations (click on a link, download a file, log into a website, charge a phone); high numbers.',
+            everydayEnglish: '10C: Asking for help (Would you mind showing me...? Do you mind explaining...?); checking instructions.',
+            writingTask: '10D: Write an online post expressing an opinion linking ideas with also, too and as well.',
+            activity: 'Comparativa técnica de dispositivos y foro de opinión sobre comunicación digital.'
+          },
+          {
+            id: 'S11', num: 11, pucpCycle: 'Básico 7–8 (A2+)', unitRef: 'Unit 11: Entertainment',
+            title: 'Experiencias Culturales, Cine, Música y Reseñas',
+            cefr: 'A2+ • 60 min Virtual',
+            objective: 'Preguntar y responder sobre experiencias de vida sin tiempo específico, contrastar con eventos pasados definidos y dar opiniones.',
+            grammar: 'Present perfect (ever/never) vs. Past simple; irregular past participles; wordpower: multi-word verbs.',
+            vocabulary: 'Entertainment, films, TV programmes and kinds of music.',
+            everydayEnglish: '11C: Asking for and expressing opinions about films/events; responding to an opinion.',
+            writingTask: '11D: Write a structured film or event review.',
+            activity: 'Tertulia cultural sobre cine y música + redacción de reseña crítica.'
+          },
+          {
+            id: 'S12', num: 12, pucpCycle: 'Básico 7–8 (A2+)', unitRef: 'Unit 12: Travel & Review A2',
+            title: 'Planes de Vacaciones, Consejos de Viaje y Evaluación A2',
+            cefr: 'A2+ • 60 min Virtual',
+            objective: 'Expresar planes futuros de viaje, dar recomendaciones usando should/shouldn’t y consolidar competencias de salida del Nivel Básico.',
+            grammar: 'be going to (future plans); should / shouldn’t for advice; wordpower: take.',
+            vocabulary: 'Geography & natural places; travel collocations; hotel check-in & tourism.',
+            everydayEnglish: '12C: Checking in at a hotel; asking for tourist information; showing surprise.',
+            writingTask: '12D: Write an email with travel advice using structured paragraphs (Evaluación Final Básico).',
+            activity: 'Simulacro integral Cambridge A2 Key (KET) / Salida Básico 8.'
+          }
+        ]
+      },
+
+      // =====================================================================
+      // NIVEL 2: INTERMEDIO (INTERMEDIO 1 – INTERMEDIO 8 | EMPOWER B1–B1+)
+      // =====================================================================
+      {
+        id: 'intermedio',
+        number: 2,
+        shortName: 'Nivel Intermedio (I1–I8)',
+        title: 'Nivel 2: Intermedio Comunicativo (Ciclos Intermedio 1 – Intermedio 8)',
+        cefr: 'MCER B1 – B2 • Cambridge Empower B1 & B1+',
+        institutionsRef: 'OTTO Intermedio: Ciclos I1 a I8 (12 Unidades / 12 Sesiones)',
+        badgeBg: 'bg-navy-800 text-white',
+        description: 'Sílabo de Intermedio 1 a Intermedio 8 basado en Cambridge Empower B1/B1+. Desarrolla autonomía comunicativa, manejo de tiempos narrativos, condicionales, voz pasiva, estilo indirecto y redacción profesional de cartas, ensayos breves y reportes.',
+        subcycles: ['Todos', 'Intermedio 1–2 (B1)', 'Intermedio 3–4 (B1)', 'Intermedio 5–6 (B1+)', 'Intermedio 7–8 (B2)'],
+        sessions: [
+          {
+            id: 'S13', num: 13, pucpCycle: 'Intermedio 1–2 (B1)', unitRef: 'Unit 1: Communicating',
+            title: 'Formulación de Preguntas, Comunicación y Redes Sociales',
+            cefr: 'B1 • 60 min Virtual',
+            objective: 'Formular preguntas directas e indirectas con precisión, contrastar hábitos con tendencias actuales y gestionar saludos/despedidas.',
+            grammar: 'Question forms (auxiliary verbs, word order, subject/object questions); Present simple vs. Present continuous; wordpower: like.',
+            vocabulary: 'Common adjectives; adverbs of degree & frequency (particularly, fairly, pretty, rarely, hardly ever).',
+            everydayEnglish: '1C: Greeting people & ending conversations (Long time no see, What a lovely surprise, I really must go).',
+            writingTask: '1D: Write a personal email updating a friend, correcting spelling and grammar mistakes.',
+            activity: 'Networking dinámico y análisis sobre el impacto de las redes sociales en el trabajo.'
+          },
+          {
+            id: 'S14', num: 14, pucpCycle: 'Intermedio 1–2 (B1)', unitRef: 'Unit 2: Travel and Tourism',
+            title: 'Narración de Aventuras, Incidentes de Viaje y Blogs',
+            cefr: 'B1 • 60 min Virtual',
+            objective: 'Combinar pasado simple y pasado continuo para narrar anécdotas de viaje, describir problemas logísticos y pedir información en estaciones.',
+            grammar: 'Past simple vs. Past continuous (when / while); wordpower: off (turn off, set off, take off, break off).',
+            vocabulary: 'Tourism (sightseeing, unpack, hostel, visa); travel collocations & problems (traffic jam, strike, turbulence, break down).',
+            everydayEnglish: '2C: Asking for information in a public place (Could you tell me which platform...?, Is there anything else...?).',
+            writingTask: '2D: Write a travel blog post using linking words (so, because, but, although, when).',
+            activity: 'Relato de una contingencia de viaje y atención en terminal internacional.'
+          },
+          {
+            id: 'S15', num: 15, pucpCycle: 'Intermedio 1–2 (B1)', unitRef: 'Unit 3: Money',
+            title: 'Finanzas Personales, Compras y Proyectos Solidarios',
+            cefr: 'B1 • 60 min Virtual',
+            objective: 'Diferenciar experiencias pasadas sin fecha (Present Perfect) de hechos cerrados (Past Simple), usar already/yet y negociar en tiendas.',
+            grammar: 'Present perfect vs. Past simple; Present perfect with already, just and yet; wordpower: just.',
+            vocabulary: 'Money and shopping (afford, lend, borrow, loan, bank account, bargain, discount); make / do / give collocations.',
+            everydayEnglish: '3C: Talking to people in shops (Do you have anything cheaper? On second thoughts..., Enter your PIN).',
+            writingTask: '3D: Write a structured email to colleagues about raising money for a charity using clear paragraphing.',
+            activity: 'Simulación de compra/devolución y propuesta de campaña corporativa de responsabilidad social.'
+          },
+          {
+            id: 'S16', num: 16, pucpCycle: 'Intermedio 3–4 (B1)', unitRef: 'Unit 4: Social Life',
+            title: 'Planes Sociales, Predicciones y Organización de Eventos',
+            cefr: 'B1 • 60 min Virtual',
+            objective: 'Distinguir planes acordados (Present Continuous) de intenciones (be going to) y decisiones espontáneas/ofertas (will/shall).',
+            grammar: 'Present continuous and be going to; will / won’t / shall for offers, promises and predictions; wordpower: look.',
+            vocabulary: 'Clothes and appearance; adjectives for describing places (ancient, peaceful, ordinary, huge, indoor/outdoor).',
+            everydayEnglish: '4C: Making arrangements (Are you doing anything on...?, Hang on a minute, I can’t do Wednesday).',
+            writingTask: '4D: Write a formal or informal reply to an event invitation accepting or declining with justification.',
+            activity: 'Organización de un evento empresarial y coordinación de agendas complejas.'
+          },
+          {
+            id: 'S17', num: 17, pucpCycle: 'Intermedio 3–4 (B1)', unitRef: 'Unit 5: Work',
+            title: 'Entorno Laboral, Normativas, Predicciones y Postulaciones',
+            cefr: 'B1 • 60 min Virtual',
+            objective: 'Expresar reglas, obligaciones y permisos en el trabajo, hacer predicciones profesionales y redactar una carta de postulación (Cover Letter).',
+            grammar: 'must / mustn’t / have to / don’t have to / can / can’t; will and might / might not for predictions; wordpower: job and work.',
+            vocabulary: 'Work conditions (salary, qualifications, training, working environment, self-employed, long hours); professions.',
+            everydayEnglish: '5C: Making offers and suggestions (Shall I...?, Why don’t I...?, Maybe you should...); responding politely.',
+            writingTask: '5D: Write a formal job application email attaching a CV and requesting salary/schedule details.',
+            activity: 'Entrevista de trabajo simulada y redacción de postulación a puesto internacional.'
+          },
+          {
+            id: 'S18', num: 18, pucpCycle: 'Intermedio 3–4 (B1)', unitRef: 'Unit 6: Problems and Advice',
+            title: 'Resolución de Problemas, Consejos y Empatía Profesional',
+            cefr: 'B1+ • 60 min Virtual',
+            objective: 'Dar consejos estructurados, utilizar el infinitivo con "to" en diversos patrones, diferenciar adjetivos -ed/-ing y mostrar empatía.',
+            grammar: 'Imperative & should / shouldn’t; Uses of to + infinitive (purpose, after adjectives, after question words); wordpower: Verb + to.',
+            vocabulary: 'Verbs with dependent prepositions (deal with, concentrate on, ask for, pay for, borrow from); -ed / -ing adjectives.',
+            everydayEnglish: '6C: Asking for and giving advice (What do you think I should do? I’d speak to...); showing sympathy (How awful!).',
+            writingTask: '6D: Write an email giving structured advice using ordering linkers (First of all, Secondly) and examples (for example, such as).',
+            activity: 'Consultoría entre pares sobre estrés laboral y gestión de carga de trabajo.'
+          },
+          {
+            id: 'S19', num: 19, pucpCycle: 'Intermedio 5–6 (B1+)', unitRef: 'Unit 7: Changes',
+            title: 'Cambios de Vida, Hábitos Pasados y Consultas Médicas',
+            cefr: 'B1+ • 60 min Virtual',
+            objective: 'Comparar situaciones con estructuras avanzadas (as...as, comparatives + ever), hablar de hábitos pasados con used to y describir síntomas.',
+            grammar: 'Comparatives and superlatives (not as... as, much warmer, the happiest I’ve ever been); used to / didn’t use to; wordpower: change.',
+            vocabulary: 'get collocations (get in touch, get to know, get an offer, get paid); health collocations (give up, put on weight, keep in shape).',
+            everydayEnglish: '7C: Describing symptoms & doctors’ questions (It hurts all the time, I’ll give you a prescription).',
+            writingTask: '7D: Write a blog post about making a major lifestyle change ordering events clearly.',
+            activity: 'Análisis de evolución personal/profesional y simulación de atención médica.'
+          },
+          {
+            id: 'S20', num: 20, pucpCycle: 'Intermedio 5–6 (B1+)', unitRef: 'Unit 8: Culture',
+            title: 'Arte, Literatura, Voz Pasiva y Reseñas Culturales',
+            cefr: 'B1+ • 60 min Virtual',
+            objective: 'Describir obras de arte, libros y monumentos usando la voz pasiva en presente y pasado, y expresar duración con for y since.',
+            grammar: 'The passive: present simple and past simple; Present perfect with for and since; wordpower: by.',
+            vocabulary: 'Art, music and literature; sports and leisure activities.',
+            everydayEnglish: '8C: Apologies and excuses (I’m really sorry I haven’t called...); intonation for continuing or finishing.',
+            writingTask: '8D: Write a book or film review balancing positive and negative comments with although and however.',
+            activity: 'Presentación sobre patrimonio cultural y crítica literaria/cinematográfica.'
+          },
+          {
+            id: 'S21', num: 21, pucpCycle: 'Intermedio 5–6 (B1+)', unitRef: 'Unit 9: Achievements',
+            title: 'Logros Académicos, Primer Condicional y Patrones Verbales',
+            cefr: 'B2 • 60 min Virtual',
+            objective: 'Plantear consecuencias reales futuras (First Conditional), dominar verbos seguidos de infinitivo o gerundio y gestionar llamadas formales.',
+            grammar: 'First conditional (If + present simple, will/won’t/might); Verb patterns (verb + to + infinitive vs. verb + -ing); wordpower: put.',
+            vocabulary: 'College majors & education collocations (pass/fail exams, get a degree, revise); verbs of effort (manage, avoid, regret).',
+            everydayEnglish: '9C: Phoning people you know and don’t know (Who’s calling, please? Could you put me through?).',
+            writingTask: '9D: Write a formal student/professional profile avoiding repetition with pronouns and synonyms.',
+            activity: 'Simulación de llamadas de recepción corporativa y planificación de carrera.'
+          },
+          {
+            id: 'S22', num: 22, pucpCycle: 'Intermedio 7–8 (B2)', unitRef: 'Unit 10: Values',
+            title: 'Dilemas Éticos, Segundo Condicional y Reclamos Formales',
+            cefr: 'B2 • 60 min Virtual',
+            objective: 'Debatir situaciones hipotéticas o dilemas morales (Second Conditional), usar cuantificadores (too/enough) y presentar reclamos.',
+            grammar: 'Second conditional (If + past simple, would/could); Quantifiers: too / not enough; wordpower: multi-word verbs with on.',
+            vocabulary: 'Multi-word verbs (look after, give up, carry on); noun formation (-tion, -ment, -ness).',
+            everydayEnglish: '10C: Returning goods and making complaints (Can I exchange it for something else? I’d like a refund).',
+            writingTask: '10D: Write a formal email to apologise explaining reasons clearly.',
+            activity: 'Debate sobre ética empresarial y roleplay de atención al cliente en reclamos.'
+          },
+          {
+            id: 'S23', num: 23, pucpCycle: 'Intermedio 7–8 (B2)', unitRef: 'Unit 11: Discovery and Invention',
+            title: 'Ciencia, Tecnología, Cláusulas Relativas y Artículos',
+            cefr: 'B2 • 60 min Virtual',
+            objective: 'Definir inventos, personas y lugares mediante cláusulas relativas, dominar el uso de artículos (a/an/the/zero) y orientarse en edificios.',
+            grammar: 'Defining relative clauses (who, which, that, where); Articles (a/an, the, no article); wordpower: preposition + noun.',
+            vocabulary: 'Compound nouns; adverbials of luck and chance (fortunately, by chance, accidentally, surprisingly).',
+            everydayEnglish: '11C: Asking for and giving directions inside a large building (It’s straight ahead, Take the lift to the 3rd floor).',
+            writingTask: '11D: Write a web post giving an opinion on an important invention expressing results and reasons.',
+            activity: 'Pitch de innovación tecnológica y guía dentro de un complejo corporativo.'
+          },
+          {
+            id: 'S24', num: 24, pucpCycle: 'Intermedio 7–8 (B2)', unitRef: 'Unit 12: Characters & Review B1+',
+            title: 'Relatos Complejos, Estilo Indirecto y Evaluación Intermedio',
+            cefr: 'B2 • 60 min Virtual',
+            objective: 'Secuenciar acciones pasadas con Past Perfect, reportar lo que otros dijeron (Reported Speech) y aprobar el hito de salida Intermedio 8.',
+            grammar: 'Past perfect; Reported speech (say / tell + backshift); wordpower: age.',
+            vocabulary: 'Animals & nature; personality adjectives (selfish, reliable, generous, sensible).',
+            everydayEnglish: '12C: Agreeing and disagreeing politely (I’m pretty sure..., That’s a good point, but...).',
+            writingTask: '12D: Write a narrative story about an accident and rescue using past time linkers (Evaluación Final Intermedio).',
+            activity: 'Simulacro integral Cambridge B1 Preliminary (PET) / Salida Intermedio 8.'
+          }
+        ]
+      },
+
+      // =====================================================================
+      // NIVEL 3: AVANZADO (AVANZADO 1 – AVANZADO 6 | EMPOWER B2–C1)
+      // =====================================================================
+      {
+        id: 'avanzado',
+        number: 3,
+        shortName: 'Nivel Avanzado (A1–A6)',
+        title: 'Nivel 3: Avanzado de Alta Precisión (Ciclos Avanzado 1 – Avanzado 6)',
+        cefr: 'MCER B2+ – C1 • Cambridge Empower B2 & C1',
+        institutionsRef: 'OTTO Avanzado: Ciclos A1 a A6 (12 Módulos / 12 Sesiones)',
+        badgeBg: 'bg-ottoRed-700 text-white',
+        description: 'Corresponde a los ciclos Avanzado 1 a Avanzado 6 basados en Cambridge Empower B2 Upper-Intermediate / C1 Advanced. Perfecciona la precisión gramatical, el registro académico/ejecutivo, la argumentación crítica y la preparación para certificaciones internacionales (FCE, CAE, IELTS).',
+        subcycles: ['Todos', 'Avanzado 1–2 (B2+)', 'Avanzado 3–4 (C1)', 'Avanzado 5–6 (C1+)'],
+        sessions: [
+          {
+            id: 'S25', num: 25, pucpCycle: 'Avanzado 1–2 (B2+)', unitRef: 'Adv Module 1: Outstanding People',
+            title: 'Liderazgo, Tiempos Narrativos Avanzados y Perfil Biográfico',
+            cefr: 'B2+ • 60 min Virtual',
+            objective: 'Analizar rasgos de líderes inspiradores utilizando tiempos narrativos complejos y preguntas indirectas con matices de cortesía.',
+            grammar: 'Review of tenses; Past perfect continuous; Indirect questions & question tags for confirmation.',
+            vocabulary: 'Character & leadership adjectives (determined, inspiring, stubborn, naive, self-confident); trying and succeeding.',
+            everydayEnglish: 'Breaking off a conversation politely & explaining/checking understanding in high-level discussions.',
+            writingTask: 'Write an in-depth profile article of an influential figure using varied sentence structures.',
+            activity: 'Seminario: Análisis de casos de liderazgo global y entrevistas de perfil ejecutivo.'
+          },
+          {
+            id: 'S26', num: 26, pucpCycle: 'Avanzado 1–2 (B2+)', unitRef: 'Adv Module 2: Survival & Risk',
+            title: 'Gestión de Riesgos, Hábitos Pasados y Condicionales Irreales',
+            cefr: 'B2+ • 60 min Virtual',
+            objective: 'Evaluar situaciones críticas y toma de decisiones bajo presión empleando estructuras de arrepentimiento y hábitos.',
+            grammar: 'Narrative tenses review; Future time clauses and conditionals (provided that, as long as, unless); used to vs. would.',
+            vocabulary: 'Expressions with get; animals and the environment; risk and survival terminology.',
+            everydayEnglish: 'Giving compliments and responding; agreeing using question tags and emphatic auxiliaries.',
+            writingTask: 'Write a set of safety/operational guidelines using cohesive devices and formal imperatives.',
+            activity: 'Estudio de caso: Toma de decisiones en entornos de incertidumbre operativa.'
+          },
+          {
+            id: 'S27', num: 27, pucpCycle: 'Avanzado 1–2 (B2+)', unitRef: 'Adv Module 3: Talent & Performance',
+            title: 'Talento, Alto Rendimiento y Multi-word Verbs Avanzados',
+            cefr: 'B2+ • 60 min Virtual',
+            objective: 'Debatir sobre talento innato vs. práctica deliberada utilizando Present Perfect Simple/Continuous y phrasal verbs complejos.',
+            grammar: 'Multi-word verbs (transitive/intransitive, separable/inseparable); Present perfect simple vs. continuous.',
+            vocabulary: 'Ability and achievement (outstanding, exceptional, skilled, potential); words connected with sport and performance.',
+            everydayEnglish: 'Making careful suggestions & keeping to the topic in professional brainstorming sessions.',
+            writingTask: 'Write a descriptive evaluation report on talent development programs.',
+            activity: 'Panel de discusión sobre gestión del talento y evaluación de desempeño.'
+          },
+          {
+            id: 'S28', num: 28, pucpCycle: 'Avanzado 1–2 (B2+)', unitRef: 'Adv Module 4: Life Lessons',
+            title: 'Aprendizaje Continuo, Deducción en el Pasado y Ensayos Críticos',
+            cefr: 'B2+ • 60 min Virtual',
+            objective: 'Formular hipótesis y deducciones lógicas sobre hechos pasados y contrastar experiencias educativas.',
+            grammar: 'used to and would for past states/habits; Obligation and permission (be allowed to, be supposed to, let, make).',
+            vocabulary: 'Cause and result; talking about difficulty; education and lifelong learning.',
+            everydayEnglish: 'Expressing careful disagreement & sounding sympathetic in sensitive conversations.',
+            writingTask: 'Write a contrast essay comparing traditional vs. modern executive education.',
+            activity: 'Debate estructurado sobre reforma educativa y aprendizaje corporativo.'
+          },
+          {
+            id: 'S29', num: 29, pucpCycle: 'Avanzado 3–4 (C1)', unitRef: 'Adv Module 5: Chance & Sustainability',
+            title: 'Sostenibilidad, Proyecciones Futuras y Probabilidad',
+            cefr: 'C1 • 60 min Virtual',
+            objective: 'Realizar proyecciones a largo plazo sobre cambio climático y economía sostenible usando Future Perfect y Future Continuous.',
+            grammar: 'Future probability (bound to, likely to, unlikely to, could well); Future perfect and future continuous.',
+            vocabulary: 'Adjectives describing attitude; the natural world; environmental impact and sustainability.',
+            everydayEnglish: 'Discussing advantages and disadvantages; responding to an idea with nuance.',
+            writingTask: 'Write a balanced argument essay (For and Against) on corporate environmental policies.',
+            activity: 'Simulación de cumbre de sostenibilidad y defensa de políticas ESG.'
+          },
+          {
+            id: 'S30', num: 30, pucpCycle: 'Avanzado 3–4 (C1)', unitRef: 'Adv Module 6: Around the Globe',
+            title: 'Globalización, Gerundios/Infinitivos y Voz Pasiva Avanzada',
+            cefr: 'C1 • 60 min Virtual',
+            objective: 'Analizar fenómenos culturales y migratorios utilizando estructuras pasivas impersonales (It is believed that...) y patrones verbales.',
+            grammar: 'Gerunds and infinitives (verbs that change meaning: remember, regret, stop, try); The passive (advanced structures & causative have/get).',
+            vocabulary: 'Travel and tourism impact; describing changes (subtle, dramatic, gradual, rapid).',
+            everydayEnglish: 'Introducing requests & showing you are grateful in formal international contexts.',
+            writingTask: 'Write a formal letter/email of complaint or policy recommendation.',
+            activity: 'Análisis de impacto de la globalización y redacción de propuestas institucionales.'
+          },
+          {
+            id: 'S31', num: 31, pucpCycle: 'Avanzado 3–4 (C1)', unitRef: 'Adv Module 7: City Living',
+            title: 'Urbanismo, Arquitectura, Demasiado/Suficiente y Causativos',
+            cefr: 'C1 • 60 min Virtual',
+            objective: 'Evaluar la calidad de vida en megaciudades (como Lima), proponer mejoras de infraestructura y argumentar soluciones.',
+            grammar: 'too / enough / so / such; Causative have/get; Quantifiers in formal register.',
+            vocabulary: 'Describing life in cities (congestion, infrastructure, quality of life, urban sprawl); houses and buildings.',
+            everydayEnglish: 'Imagining how things could be; using vague language appropriately in conversation.',
+            writingTask: 'Write a formal proposal to improve urban mobility or public spaces.',
+            activity: 'Foro urbano: Presentación de propuesta de mejora de infraestructura urbana.'
+          },
+          {
+            id: 'S32', num: 32, pucpCycle: 'Avanzado 3–4 (C1)', unitRef: 'Adv Module 8: Dilemmas & Finance',
+            title: 'Dilemas Financieros, Tercer Condicional y Condicionales Mixtos',
+            cefr: 'C1 • 60 min Virtual',
+            objective: 'Analizar decisiones económicas pasadas y sus consecuencias presentes mediante condicionales mixtos y verbos de reporte.',
+            grammar: 'First and second conditionals review; Third conditional & Mixed conditionals; should have + past participle.',
+            vocabulary: 'Money and finance (budget, debt, investment, interest rate, inflation); crime and corporate governance.',
+            everydayEnglish: 'Being encouraging & showing you have things in common during negotiations.',
+            writingTask: 'Write a critical review of a documentary, podcast or financial case study.',
+            activity: 'Análisis post-mortem de decisiones empresariales mediante condicionales mixtos.'
+          },
+          {
+            id: 'S33', num: 33, pucpCycle: 'Avanzado 5–6 (C1+)', unitRef: 'Adv Module 9: Discoveries & Health',
+            title: 'Innovación Científica, Cláusulas Relativas y Deducción',
+            cefr: 'C1+ • 60 min Virtual',
+            objective: 'Explicar avances médicos y científicos con precisión usando cláusulas relativas no definitorias y modales de especulación.',
+            grammar: 'Relative clauses (defining, non-defining, prepositions in relative clauses); Reported speech: reporting verbs (claim, deny, urge, recommend).',
+            vocabulary: 'Health and medical breakthroughs; describing people and cognitive processes.',
+            everydayEnglish: 'Expressing uncertainty & clarifying a misunderstanding in technical discussions.',
+            writingTask: 'Write an academic/professional essay synthesizing two opposing viewpoints.',
+            activity: 'Seminario científico: Presentación y cuestionamiento crítico de innovaciones.'
+          },
+          {
+            id: 'S34', num: 34, pucpCycle: 'Avanzado 5–6 (C1+)', unitRef: 'Adv Module 10: Possibilities & Style',
+            title: 'Inversión Enfática, Oraciones Hendidas y Matices Discursivos',
+            cefr: 'C1+ • 60 min Virtual',
+            objective: 'Elevar el estilo discursivo mediante inversión negativa (Not only..., Seldom...), cleft sentences y subjuntivo formal.',
+            grammar: 'Negative inversion (Never have I..., Under no circumstances...); Cleft sentences (What we need is..., It was... who); Subjunctive.',
+            vocabulary: 'Adjectives with prefixes; verbs of effort; formal discourse markers (Notwithstanding, Albeit, Thereby).',
+            everydayEnglish: 'Describing how you felt & interrupting and announcing news with diplomatic precision.',
+            writingTask: 'Write a persuasive opinion piece or keynote speech introduction.',
+            activity: 'Oratoria ejecutiva: Transformación de textos neutros a discursos de alto impacto.'
+          },
+          {
+            id: 'S35', num: 35, pucpCycle: 'Avanzado 5–6 (C1+)', unitRef: 'Adv Module 11: Critical Analysis',
+            title: 'Nominalización, Cláusulas Participiales y Análisis de Sesgos',
+            cefr: 'C1+ • 60 min Virtual',
+            objective: 'Comprimir información densa mediante nominalización y cláusulas participiales, e identificar sesgos en medios internacionales.',
+            grammar: 'Participle clauses (-ing / -ed); Nominalisation for academic/executive density; Concession clauses (Even though, Much as, Despite).',
+            vocabulary: 'Media literacy, rhetoric, bias, empirical evidence, correlation vs. causation.',
+            everydayEnglish: 'Hedging and softening claims (It would appear that..., Arguably..., To a certain extent...).',
+            writingTask: 'Write an executive summary synthesizing complex data and research findings.',
+            activity: 'Taller de pensamiento crítico: Deconstrucción de artículos de The Economist / Harvard Business Review.'
+          },
+          {
+            id: 'S36', num: 36, pucpCycle: 'Avanzado 5–6 (C1+)', unitRef: 'Adv Module 12: C1 Certification Prep',
+            title: 'Consolidación C1 y Simulacro Cambridge CAE / IELTS Academic',
+            cefr: 'C1+ • 60 min Virtual',
+            objective: 'Dominar las estrategias de evaluación internacional (Reading & Use of English, Writing, Listening & Speaking) para certificar C1.',
+            grammar: 'Comprehensive review of C1 structures: Key word transformations, collocations, register consistency.',
+            vocabulary: 'High-frequency C1 lexical sets, idiomatic expressions and academic/formal register.',
+            everydayEnglish: 'Sustaining long-turn speaking (Comparing, speculating, evaluating and reaching consensus).',
+            writingTask: 'Timed C1 Writing Task: Formal Report or Essay (220–260 words) (Evaluación Final Avanzado).',
+            activity: 'Simulacro oficial cronometrado de Cambridge C1 Advanced (CAE) / Salida Avanzado 6.'
+          }
+        ]
+      },
+
+      // =====================================================================
+      // NIVEL 4: CORPORATIVO (INGLÉS EJECUTIVO Y NEGOCIOS | BEC HIGHER)
+      // =====================================================================
+      {
+        id: 'corporativo',
+        number: 4,
+        shortName: 'Nivel Corporativo (Exec)',
+        title: 'Nivel 4: Inglés Corporativo y Alta Dirección (Post-Avanzado / BEC Higher)',
+        cefr: 'Business English • Cambridge BEC Higher (B2+ – C1+)',
+        institutionsRef: 'Especialización Ejecutiva para Líderes, Gerentes y Consultores (12 Módulos)',
+        badgeBg: 'bg-navy-900 text-white',
+        description: 'Programa de especialización para profesionales que operan en entornos multinacionales. Domina la conducción de directorios, negociaciones B2B, reportes financieros y KPIs, liderazgo intercultural, ventas consultivas y comunicación de crisis.',
+        subcycles: ['Todos', 'Gobernanza y Estrategia', 'Finanzas y Negociación', 'Liderazgo y Ventas B2B'],
+        sessions: [
+          {
+            id: 'S37', num: 37, pucpCycle: 'Gobernanza y Estrategia', unitRef: 'Corp Module 1: Executive Presence',
+            title: 'Networking Internacional, Elevator Pitch y Gobernanza',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Estructurar un Elevator Pitch ejecutivo de 60 segundos y presentar estructuras de gobierno corporativo en juntas internacionales.',
+            grammar: 'Cleft sentences for emphasis; Stative vs. dynamic verbs in executive reporting; Modal verbs for diplomatic softening.',
+            vocabulary: 'C-suite roles, board of directors, stakeholders, shareholders, value proposition, core competency.',
+            everydayEnglish: 'Building rapport at international summits; transitioning smoothly from small talk to business agenda.',
+            writingTask: 'Draft a concise Executive Bio and LinkedIn Headline tailored for international boards.',
+            activity: 'Simulación de cóctel ejecutivo internacional y presentación de estructura corporativa.'
+          },
+          {
+            id: 'S38', num: 38, pucpCycle: 'Gobernanza y Estrategia', unitRef: 'Corp Module 2: Chairing Meetings',
+            title: 'Conducción de Directorios y Toma de Decisiones Estratégicas',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Dirigir reuniones de alto nivel controlando tiempos, moderando interrupciones y sintetizando acuerdos accionables.',
+            grammar: 'Imperatives softened with diplomatic phrasing; Reported speech for minutes; Future forms for action items.',
+            vocabulary: 'Agenda, quorum, consensus, deadlock, minutes, action items, motion, adjourn.',
+            everydayEnglish: 'Keeping discussions on track ("Let’s table that for now", "Could we circle back to...").',
+            writingTask: 'Write formal Board Meeting Minutes with clear ownership and deadlines.',
+            activity: 'Roleplay: Presidir una reunión de comité ejecutivo con desacuerdos departamentales.'
+          },
+          {
+            id: 'S39', num: 39, pucpCycle: 'Gobernanza y Estrategia', unitRef: 'Corp Module 3: Strategic Planning',
+            title: 'Análisis FODA, Ventaja Competitiva y Transformación Digital',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Presentar diagnósticos estratégicos (SWOT / Porter) y defender hojas de ruta de transformación tecnológica.',
+            grammar: 'Conditionals for scenario planning (What if..., Supposing...); Passive voice in process and strategy descriptions.',
+            vocabulary: 'Market share, disruption, scalability, benchmarking, synergy, digital transformation, ROI.',
+            everydayEnglish: 'Signposting in high-stakes presentations ("Turning now to our Q3 strategic pillars...").',
+            writingTask: 'Write a 1-page Strategic Executive Brief proposing a digital initiative.',
+            activity: 'Presentación de caso de transformación digital ante comité de inversiones.'
+          },
+          {
+            id: 'S40', num: 40, pucpCycle: 'Gobernanza y Estrategia', unitRef: 'Corp Module 4: Crisis Communication',
+            title: 'Gestión de Crisis, Relaciones Públicas y Control de Daños',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Redactar comunicados oficiales bajo presión y responder preguntas incisivas de prensa o inversionistas sin comprometer a la empresa.',
+            grammar: 'Passive voice to shift focus; Hedging & distancing language; Past modals of deduction and regret.',
+            vocabulary: 'Contingency plan, damage control, transparency, accountability, press release, recall, mitigation.',
+            everydayEnglish: 'Bridging techniques in media interviews ("What’s crucial to understand here is...").',
+            writingTask: 'Draft an official Press Release addressing an operational disruption.',
+            activity: 'Simulación de rueda de prensa de emergencia con preguntas difíciles en vivo.'
+          },
+          {
+            id: 'S41', num: 41, pucpCycle: 'Finanzas y Negociación', unitRef: 'Corp Module 5: Financial Reporting',
+            title: 'Lectura de Estados Financieros, KPIs y Tendencias Económicas',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Interpretar y exponer resultados trimestrales (P&L, EBITDA, flujo de caja) describiendo variaciones con precisión léxica.',
+            grammar: 'Prepositions with numbers (rise by, stand at, peak at); Adverbs and adjectives of degree (plummet, surge, plateau).',
+            vocabulary: 'Revenue, gross margin, EBITDA, overhead, cash flow, liabilities, year-on-year (YoY), forecast.',
+            everydayEnglish: 'Explaining anomalies in financial charts and defending budget variances.',
+            writingTask: 'Write a Quarterly Financial Performance Summary for international shareholders.',
+            activity: 'Presentación de resultados trimestrales (Earnings Call) con sesión de Q&A.'
+          },
+          {
+            id: 'S42', num: 42, pucpCycle: 'Finanzas y Negociación', unitRef: 'Corp Module 6: B2B Negotiations I',
+            title: 'Preparación de Negociaciones B2B, ZOPA y BATNA',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Establecer posiciones de apertura, identificar la zona de posible acuerdo (ZOPA) y formular propuestas condicionadas.',
+            grammar: 'First and Second Conditionals for bargaining ("If you were to commit to..., we could offer..."); Inversion for emphasis.',
+            vocabulary: 'Leverage, BATNA, ZOPA, concession, bottom line, deadlock, counter-offer, mutual benefit.',
+            everydayEnglish: 'Probing for underlying interests without revealing your walk-away price.',
+            writingTask: 'Prepare a Negotiation Strategy Sheet outlining targets, limits and trade-offs.',
+            activity: 'Negociación bilateral B2B sobre términos de suministro y exclusividad regional.'
+          },
+          {
+            id: 'S43', num: 43, pucpCycle: 'Finanzas y Negociación', unitRef: 'Corp Module 7: B2B Negotiations II',
+            title: 'Cierre de Acuerdos, Contratos y Resolución de Conflictos',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Superar puntos muertos (deadlocks), revisar cláusulas contractuales clave y cerrar acuerdos ganar-ganar.',
+            grammar: 'Formal modal verbs (shall, must, should) in legal/contractual English; Defining and non-defining relative clauses.',
+            vocabulary: 'Indemnity, breach of contract, SLA (Service Level Agreement), arbitration, force majeure, compliance.',
+            everydayEnglish: 'Summarizing agreed terms and confirming commitment before signing.',
+            writingTask: 'Write a formal Letter of Intent (LOI) or Memorandum of Understanding (MOU) summary.',
+            activity: 'Cierre de contrato internacional y resolución de disputa por incumplimiento de SLA.'
+          },
+          {
+            id: 'S44', num: 44, pucpCycle: 'Finanzas y Negociación', unitRef: 'Corp Module 8: Mergers & Investment',
+            title: 'Fusiones, Adquisiciones (M&A) y Pitch para Inversionistas',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Estructurar una presentación de levantamiento de capital (Series A / M&A) destacando tracción, métricas y valoración.',
+            grammar: 'Future Perfect & Future Continuous for growth projections; Nominalisation for formal pitch decks.',
+            vocabulary: 'Due diligence, valuation, equity, venture capital, acquisition, burn rate, exit strategy.',
+            everydayEnglish: 'Handling skeptical investor objections with data-backed confidence.',
+            writingTask: 'Write an Investment Teaser / Executive Summary for prospective capital partners.',
+            activity: 'Shark Tank Ejecutivo: Pitch de 5 minutos frente a panel de inversionistas.'
+          },
+          {
+            id: 'S45', num: 45, pucpCycle: 'Liderazgo y Ventas B2B', unitRef: 'Corp Module 9: Cross-Cultural Leadership',
+            title: 'Liderazgo Intercultural y Gestión de Equipos Remotos Globales',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Adaptar el estilo de comunicación según culturas de alto y bajo contexto (Hofstede / Erin Meyer) para liderar equipos distribuidos.',
+            grammar: 'Indirect questions and negative questions for polite feedback; Modals of obligation and expectation.',
+            vocabulary: 'High-context vs. low-context, hierarchy, consensus-driven, psychological safety, onboarding, alignment.',
+            everydayEnglish: 'Giving constructive performance feedback across different cultural expectations.',
+            writingTask: 'Write a Cross-Cultural Team Charter establishing communication norms.',
+            activity: 'Estudio de caso: Resolución de fricciones entre equipos de LATAM, EE.UU. y Europa.'
+          },
+          {
+            id: 'S46', num: 46, pucpCycle: 'Liderazgo y Ventas B2B', unitRef: 'Corp Module 10: Consultative B2B Sales',
+            title: 'Ventas Consultivas B2B, Diagnóstico y Manejo de Objeciones',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Aplicar metodología SPIN Selling para descubrir puntos de dolor del cliente corporativo y articular soluciones de alto valor.',
+            grammar: 'Open-ended diagnostic questions; Comparative structures to contrast total cost of ownership (TCO).',
+            vocabulary: 'Pain points, lead qualification, pipeline, value-added, churn rate, upselling, consultative approach.',
+            everydayEnglish: 'Reframing price objections into long-term ROI discussions.',
+            writingTask: 'Write a tailored B2B Commercial Proposal following an executive discovery call.',
+            activity: 'Roleplay: Llamada de descubrimiento comercial con un Director de Operaciones.'
+          },
+          {
+            id: 'S47', num: 47, pucpCycle: 'Liderazgo y Ventas B2B', unitRef: 'Corp Module 11: Supply Chain & ESG',
+            title: 'Cadenas de Suministro Globales, Sostenibilidad y Ética ESG',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Analizar riesgos en cadenas de suministro globales y comunicar iniciativas de sostenibilidad corporativa (ESG) sin caer en greenwashing.',
+            grammar: 'Causative structures (have/get something audited); Participle clauses for process efficiency.',
+            vocabulary: 'Supply chain resilience, nearshoring, carbon footprint, circular economy, ESG criteria, compliance.',
+            everydayEnglish: 'Presenting sustainability metrics to audit committees and institutional clients.',
+            writingTask: 'Draft an ESG Compliance & Supplier Code of Conduct statement.',
+            activity: 'Debate ejecutivo sobre estrategias de nearshoring en América Latina.'
+          },
+          {
+            id: 'S48', num: 48, pucpCycle: 'Liderazgo y Ventas B2B', unitRef: 'Corp Module 12: Executive Capstone',
+            title: 'Proyecto Integrador de Alta Dirección & Estándar BEC Higher',
+            cefr: 'BEC Higher • 60 min',
+            objective: 'Integrar todas las competencias ejecutivas en una defensa estratégica integral ante directorio internacional.',
+            grammar: 'Full C1+ Executive Grammar Consolidation: Register control, inversion, hedging and persuasive rhetoric.',
+            vocabulary: 'Comprehensive Business & Financial Lexicon (C1+ Mastery).',
+            everydayEnglish: 'Commanding the room: Executive Q&A defense and closing remarks.',
+            writingTask: 'Final Executive Capstone Dossier (Evaluación Final Programa Corporativo OTTO).',
+            activity: 'Simulación Final de Directorio Internacional + Certificación Interna OTTO Executive.'
+          }
+        ]
+      }
+    ];
+
+    // -----------------------------------------------------------------------
+    // 2. ESTADO GLOBAL Y PERSISTENCIA EN LOCALSTORAGE POR CORREO ELECTRÓNICO
+    // -----------------------------------------------------------------------
+    const STORAGE_KEY_USERS = 'otto_academy_users_v1';
+    const STORAGE_KEY_CURRENT = 'otto_academy_current_email_v1';
+
+    const state = {
+      users: {},
+      currentUserEmail: null,
+      activeLevelId: 'taller',
+      activeSubcycle: 'Todos',
+      authMode: 'login',
+      activeSessionModalId: null
+    };
+
+    function loadStorage() {
+      try {
+        const rawUsers = localStorage.getItem(STORAGE_KEY_USERS);
+        if (rawUsers) {
+          state.users = JSON.parse(rawUsers);
+        }
+        const savedEmail = localStorage.getItem(STORAGE_KEY_CURRENT);
+        if (savedEmail && state.users[savedEmail]) {
+          state.currentUserEmail = savedEmail;
+        }
+      } catch (e) {
+        console.error('Error cargando datos locales:', e);
+      }
+    }
+
+    function saveUsersToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY_USERS, JSON.stringify(state.users));
+        if (state.currentUserEmail) {
+          localStorage.setItem(STORAGE_KEY_CURRENT, state.currentUserEmail);
+        } else {
+          localStorage.removeItem(STORAGE_KEY_CURRENT);
+        }
+      } catch (e) {
+        console.error('Error guardando datos locales:', e);
+      }
+    }
+
+    function getCurrentUser() {
+      if (!state.currentUserEmail) return null;
+      return state.users[state.currentUserEmail] || null;
+    }
+
+    // -----------------------------------------------------------------------
+    // 3. GESTIÓN DE AUTENTICACIÓN POR CORREO ELECTRÓNICO
+    // -----------------------------------------------------------------------
+    window.openAuthModal = function(mode = 'login') {
+      window.switchAuthMode(mode);
+      const modal = document.getElementById('auth-modal');
+      if (modal) modal.classList.remove('hidden');
+      const errorBox = document.getElementById('auth-error-box');
+      if (errorBox) errorBox.classList.add('hidden');
+    };
+
+    window.closeAuthModal = function() {
+      const modal = document.getElementById('auth-modal');
+      if (modal) modal.classList.add('hidden');
+    };
+
+    window.switchAuthMode = function(mode) {
+      state.authMode = mode;
+      const tabLogin = document.getElementById('tab-login');
+      const tabRegister = document.getElementById('tab-register');
+      const fieldName = document.getElementById('field-fullname');
+      const fieldAge = document.getElementById('field-age-check');
+      const submitBtn = document.getElementById('auth-submit-btn');
+      const modalTitle = document.getElementById('auth-modal-title');
+      const errorBox = document.getElementById('auth-error-box');
+
+      if (errorBox) errorBox.classList.add('hidden');
+
+      if (mode === 'register') {
+        tabRegister.className = 'flex-1 py-3 text-sm font-bold text-navy-900 border-b-2 border-ottoRed-600 bg-white transition';
+        tabLogin.className = 'flex-1 py-3 text-sm font-medium text-slate-500 hover:text-navy-900 transition';
+        fieldName.classList.remove('hidden');
+        fieldAge.classList.remove('hidden');
+        document.getElementById('input-fullname').required = true;
+        document.getElementById('input-adult').required = true;
+        submitBtn.textContent = 'Crear Cuenta y Guardar Progreso';
+        modalTitle.textContent = 'Registro de Nuevo Estudiante';
+      } else {
+        tabLogin.className = 'flex-1 py-3 text-sm font-bold text-navy-900 border-b-2 border-ottoRed-600 bg-white transition';
+        tabRegister.className = 'flex-1 py-3 text-sm font-medium text-slate-500 hover:text-navy-900 transition';
+        fieldName.classList.add('hidden');
+        fieldAge.classList.add('hidden');
+        document.getElementById('input-fullname').required = false;
+        document.getElementById('input-adult').required = false;
+        submitBtn.textContent = 'Ingresar a mi Aula Virtual';
+        modalTitle.textContent = 'Acceso de Estudiantes';
+      }
+    };
+
+    window.handleAuthSubmit = function(event) {
+      event.preventDefault();
+      const email = document.getElementById('input-email').value.trim().toLowerCase();
+      const password = document.getElementById('input-password').value;
+      const fullName = document.getElementById('input-fullname').value.trim();
+      const errorBox = document.getElementById('auth-error-box');
+
+      if (!email || !password) return;
+
+      if (state.authMode === 'register') {
+        if (state.users[email]) {
+          errorBox.textContent = 'Este correo electrónico ya está registrado. Por favor inicia sesión.';
+          errorBox.classList.remove('hidden');
+          return;
+        }
+        state.users[email] = {
+          name: fullName || email.split('@')[0],
+          email: email,
+          password: password,
+          completedSessions: {},
+          notes: {},
+          createdAt: new Date().toISOString()
+        };
+        state.currentUserEmail = email;
+        saveUsersToStorage();
+        window.closeAuthModal();
+        renderAll();
+        showToast(`¡Bienvenido a OTTO, ${state.users[email].name}!`, 'success');
+      } else {
+        const existingUser = state.users[email];
+        if (!existingUser) {
+          errorBox.textContent = 'No encontramos una cuenta con ese correo. Haz clic en "Crear Cuenta Nueva".';
+          errorBox.classList.remove('hidden');
+          return;
+        }
+        if (existingUser.password !== password) {
+          errorBox.textContent = 'Contraseña incorrecta. Inténtalo nuevamente.';
+          errorBox.classList.remove('hidden');
+          return;
+        }
+        state.currentUserEmail = email;
+        saveUsersToStorage();
+        window.closeAuthModal();
+        renderAll();
+        showToast(`Sesión iniciada como ${existingUser.name}`, 'success');
+      }
+    };
+
+    window.quickDemoLogin = function() {
+      const demoEmail = 'alumno@ejemplo.com';
+      if (!state.users[demoEmail]) {
+        state.users[demoEmail] = {
+          name: 'Estudiante Demo OTTO',
+          email: demoEmail,
+          password: 'demo',
+          completedSessions: {
+            T01: { completedAt: '08/12/2026 09:30' }
+          },
+          notes: {
+            T01: 'Formal vs. Informal greetings: Mr., Ms., Mrs., Miss. Capital letters rules.'
+          },
+          createdAt: new Date().toISOString()
+        };
+      }
+      state.currentUserEmail = demoEmail;
+      saveUsersToStorage();
+      window.closeAuthModal();
+      renderAll();
+      showToast('Acceso rápido activado (alumno@ejemplo.com)', 'success');
+    };
+
+    window.logoutUser = function() {
+      state.currentUserEmail = null;
+      saveUsersToStorage();
+      renderAll();
+      showToast('Has cerrado sesión. Tu progreso quedó guardado.', 'info');
+    };
+
+    // -----------------------------------------------------------------------
+    // 4. RENDERIZADO DE LA INTERFAZ Y NAVEGACIÓN POR NIVELES
+    // -----------------------------------------------------------------------
+    function initApp() {
+      loadStorage();
+      renderAll();
+    }
+
+    function renderAll() {
+      renderHeaderControls();
+      renderGlobalProgress();
+      renderLevelTabs();
+      renderActiveLevelContent();
+    }
+
+    function renderHeaderControls() {
+      const container = document.getElementById('header-user-controls');
+      const guestAlert = document.getElementById('guest-alert');
+      const user = getCurrentUser();
+
+      if (user) {
+        if (guestAlert) guestAlert.classList.add('hidden');
+        container.innerHTML = `
+          <div class="hidden sm:flex items-center space-x-2.5 bg-navy-850 border border-navy-800 px-3 py-1.5 rounded-xl">
+            <div class="w-7 h-7 rounded-lg bg-ottoRed-600 text-white flex items-center justify-center font-extrabold text-xs">
+              ${user.name.charAt(0).toUpperCase()}
+            </div>
+            <div class="text-left">
+              <div class="text-xs font-bold text-white leading-tight">${user.name}</div>
+              <div class="text-[10px] text-slate-300 leading-tight">${user.email}</div>
+            </div>
+          </div>
+          <button type="button" onclick="window.logoutUser()" title="Cerrar Sesión" class="px-3 py-2 rounded-xl bg-navy-800 hover:bg-ottoRed-600 text-white border border-navy-800 text-xs font-semibold transition inline-flex items-center gap-1.5">
+            <i class="ph ph-sign-out text-base"></i>
+            <span class="hidden md:inline">Salir</span>
+          </button>
+        `;
+      } else {
+        if (guestAlert) guestAlert.classList.remove('hidden');
+        container.innerHTML = `
+          <button type="button" onclick="window.openAuthModal('login')" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white hover:bg-navy-800 transition">
+            Iniciar Sesión
+          </button>
+          <button type="button" onclick="window.openAuthModal('register')" class="px-4 py-2 rounded-xl bg-ottoRed-600 hover:bg-ottoRed-500 text-white text-xs font-bold shadow-sm transition">
+            Registrarse
+          </button>
+        `;
+      }
+    }
+
+    function renderGlobalProgress() {
+      const user = getCurrentUser();
+      const totalSessions = CURRICULUM_DATA.reduce((acc, lvl) => acc + lvl.sessions.length, 0);
+      let completedCount = 0;
+
+      if (user && user.completedSessions) {
+        completedCount = Object.keys(user.completedSessions).length;
+      }
+
+      const percentage = Math.round((completedCount / totalSessions) * 100);
+      document.getElementById('global-progress-text').textContent = `${completedCount} / ${totalSessions} Sesiones (${percentage}%)`;
+      document.getElementById('global-progress-bar').style.width = `${percentage}%`;
+
+      const badge = document.getElementById('current-user-badge');
+      const exportBtn = document.getElementById('btn-export-progress');
+
+      if (user) {
+        badge.innerHTML = `<span class="text-white font-semibold"><i class="ph-fill ph-check-circle text-ottoRed-500"></i> ${user.email}</span>`;
+        exportBtn.classList.remove('hidden');
+      } else {
+        badge.textContent = 'Modo Invitado (Inicia sesión para grabar)';
+        exportBtn.classList.add('hidden');
+      }
+    }
+
+    window.selectLevel = function(levelId) {
+      state.activeLevelId = levelId;
+      state.activeSubcycle = 'Todos';
+      renderLevelTabs();
+      renderActiveLevelContent();
+    };
+
+    window.selectSubcycle = function(subcycle) {
+      state.activeSubcycle = subcycle;
+      renderActiveLevelContent();
+    };
+
+    function renderLevelTabs() {
+      const container = document.getElementById('level-tabs');
+      const user = getCurrentUser();
+
+      container.innerHTML = CURRICULUM_DATA.map(level => {
+        const isActive = level.id === state.activeLevelId;
+        const levelCompleted = level.sessions.filter(s => user && user.completedSessions && user.completedSessions[s.id]).length;
+        const totalInLevel = level.sessions.length;
+        const pct = Math.round((levelCompleted / totalInLevel) * 100);
+
+        return `
+          <button type="button" onclick="window.selectLevel('${level.id}')" class="text-left p-4 rounded-2xl border-2 transition-all duration-200 ${
+            isActive
+              ? 'bg-navy-900 text-white border-ottoRed-600 shadow-lg'
+              : 'bg-white text-navy-900 border-slate-200 hover:border-navy-900/40 hover:bg-ice-50 shadow-sm'
+          }">
+            <div class="flex justify-between items-center mb-1.5">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider ${isActive ? 'text-ottoRed-500' : 'text-ottoRed-600'}">
+                ${level.id === 'taller' ? 'Modalidad Taller' : 'Etapa ' + level.number}
+              </span>
+              <span class="text-xs font-bold px-2 py-0.5 rounded-full ${
+                isActive ? 'bg-white/15 text-white' : 'bg-ice-100 text-navy-900'
+              }">
+                ${levelCompleted}/${totalInLevel}
+              </span>
+            </div>
+            <div class="font-extrabold text-sm sm:text-base truncate">${level.shortName}</div>
+            <div class="text-[11px] mt-0.5 truncate ${isActive ? 'text-slate-300' : 'text-slate-500'}">${level.cefr}</div>
+            <div class="w-full h-1.5 rounded-full mt-3 overflow-hidden ${isActive ? 'bg-navy-800' : 'bg-ice-100'}">
+              <div class="h-full rounded-full transition-all duration-300 ${isActive ? 'bg-ottoRed-600' : 'bg-navy-900'}" style="width: ${pct}%"></div>
+            </div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderActiveLevelContent() {
+      const level = CURRICULUM_DATA.find(l => l.id === state.activeLevelId) || CURRICULUM_DATA[0];
+      const user = getCurrentUser();
+
+      const headerContainer = document.getElementById('active-level-header');
+      headerContainer.innerHTML = `
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${level.badgeBg}">${level.cefr}</span>
+              <span class="text-xs font-semibold text-slate-700 bg-slate-100 px-2.5 py-1 rounded-lg border border-slate-200">
+                <i class="ph ph-buildings text-blue-700"></i> ${level.institutionsRef}
+              </span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">${level.title}</h2>
+            <p class="text-sm text-slate-600 mt-1.5 max-w-4xl leading-relaxed">${level.description}</p>
+          </div>
+          <div class="flex-shrink-0 bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-center">
+            <div class="text-xs text-slate-500 font-medium">Carga Curricular</div>
+            <div class="text-lg font-extrabold text-navy-900">${level.sessions.length} Sesiones</div>
+            <div class="text-[11px] text-slate-400">60 min c/u • 100% Virtual</div>
+          </div>
+        </div>
+      `;
+
+      const filterContainer = document.getElementById('subcycle-filter-bar');
+      filterContainer.innerHTML = `
+        <span class="text-xs font-bold text-navy-900 uppercase tracking-wider mr-1">Filtrar por Módulo:</span>
+        ${level.subcycles.map(sub => {
+          const active = state.activeSubcycle === sub;
+          return `
+            <button type="button" onclick="window.selectSubcycle('${sub}')" class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
+              active
+                ? 'bg-ottoRed-600 text-white shadow-sm'
+                : 'bg-white text-navy-900 border border-slate-200 hover:bg-ice-100'
+            }">
+              ${sub}
+            </button>
+          `;
+        }).join('')}
+      `;
+
+      const filteredSessions = state.activeSubcycle === 'Todos'
+        ? level.sessions
+        : level.sessions.filter(s => s.pucpCycle === state.activeSubcycle);
+
+      const gridContainer = document.getElementById('sessions-grid');
+      gridContainer.innerHTML = filteredSessions.map(session => {
+        const completionRecord = user && user.completedSessions ? user.completedSessions[session.id] : null;
+        const isCompleted = Boolean(completionRecord);
+        const hasNotes = user && user.notes && user.notes[session.id] && user.notes[session.id].trim().length > 0;
+
+        return `
+          <div class="bg-white rounded-2xl border-2 ${isCompleted ? 'border-emerald-500 ring-1 ring-emerald-500/20' : 'border-slate-200 hover:border-navy-900/30'} p-5 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="flex justify-between items-start gap-2 mb-2.5">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-ice-100 text-navy-900">
+                  ${session.id.startsWith('T') ? 'Taller ' + String(session.num).padStart(2, '0') : 'Sesión ' + String(session.num).padStart(2, '0')} • ${session.pucpCycle}
+                </span>
+                ${isCompleted
+                  ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 flex-shrink-0">
+                       <i class="ph-fill ph-check-circle text-emerald-600"></i> Completada
+                     </span>`
+                  : `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-100 text-slate-500 flex-shrink-0">
+                       <i class="ph ph-clock"></i> Pendiente
+                     </span>`
+                }
+              </div>
+
+              <div class="text-[11px] font-extrabold text-ottoRed-600 uppercase tracking-wide mb-1">
+                ${session.unitRef}
+              </div>
+
+              <h3 class="text-base font-extrabold text-navy-900 group-hover:text-ottoRed-600 transition leading-snug mb-2">
+                ${session.title}
+              </h3>
+
+              <p class="text-xs text-slate-600 leading-relaxed mb-3.5">
+                ${session.objective}
+              </p>
+
+              <div class="space-y-2 border-t border-slate-100 pt-3 text-xs">
+                <div>
+                  <span class="font-bold text-navy-900">Grammar:</span>
+                  <span class="text-slate-600">${session.grammar}</span>
+                </div>
+                <div>
+                  <span class="font-bold text-navy-900">Vocabulary:</span>
+                  <span class="text-slate-600">${session.vocabulary}</span>
+                </div>
+                <div>
+                  <span class="font-bold text-ottoRed-600">Real Language:</span>
+                  <span class="text-slate-600">${session.everydayEnglish}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+              <div class="text-[11px] text-slate-400">
+                ${isCompleted
+                  ? `<span class="text-emerald-700 font-semibold">Grabada: ${completionRecord.completedAt}</span>`
+                  : (hasNotes ? '<span class="text-navy-900 font-semibold"><i class="ph ph-note-pencil"></i> Con apuntes</span>' : `${session.cefr}`)
+                }
+              </div>
+              <button type="button" onclick="window.openSessionModal('${session.id}')" class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 ${
+                isCompleted
+                  ? 'bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200'
+                  : 'bg-navy-900 text-white hover:bg-ottoRed-600 shadow-sm'
+              }">
+                <i class="ph ph-chalkboard-teacher text-sm"></i>
+                ${isCompleted ? 'Revisar Clase' : 'Entrar a Sesión'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. MODAL DE SESIÓN VIRTUAL (DETALLE, APUNTES Y GRABACIÓN DE AVANCE)
+    // -----------------------------------------------------------------------
+    function findSessionById(sessionId) {
+      for (const level of CURRICULUM_DATA) {
+        const found = level.sessions.find(s => s.id === sessionId);
+        if (found) return { session: found, level };
+      }
+      return null;
+    }
+
+    window.openSessionModal = function(sessionId) {
+      const result = findSessionById(sessionId);
+      if (!result) return;
+
+      const { session, level } = result;
+      state.activeSessionModalId = sessionId;
+
+      const user = getCurrentUser();
+      const completionRecord = user && user.completedSessions ? user.completedSessions[session.id] : null;
+      const isCompleted = Boolean(completionRecord);
+      const existingNote = (user && user.notes && user.notes[session.id]) ? user.notes[session.id] : '';
+
+      const header = document.getElementById('session-modal-header');
+      header.innerHTML = `
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2.5 py-0.5 rounded bg-ottoRed-600 text-white text-[11px] font-extrabold uppercase">
+              ${session.id} • ${level.shortName}
+            </span>
+            <span class="text-xs text-slate-300">${session.pucpCycle} • ${session.unitRef}</span>
+          </div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-white">${session.title}</h3>
+        </div>
+        <button type="button" onclick="window.closeSessionModal()" class="text-slate-300 hover:text-white p-1.5 rounded-lg hover:bg-navy-800 transition">
+          <i class="ph ph-x text-xl"></i>
+        </button>
+      `;
+
+      const body = document.getElementById('session-modal-body');
+      body.innerHTML = `
+        <div class="bg-ice-50 border border-navy-900/15 rounded-xl p-4">
+          <div class="text-xs font-extrabold text-navy-900 uppercase tracking-wider mb-1">Goal / Objetivo de Aprendizaje</div>
+          <p class="text-sm text-slate-800 leading-relaxed">${session.objective}</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white border border-slate-200 rounded-xl p-4">
+            <div class="text-xs font-extrabold text-navy-900 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+              <i class="ph ph-brackets-curly text-ottoRed-600 text-base"></i> Grammar Focus
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${session.grammar}</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-xl p-4">
+            <div class="text-xs font-extrabold text-navy-900 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+              <i class="ph ph-books text-navy-900 text-base"></i> Vocabulary & Language Expansion
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">${session.vocabulary}</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-red-50/50 border border-red-200 rounded-xl p-4">
+            <div class="text-xs font-extrabold text-ottoRed-700 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+              <i class="ph ph-chats-circle text-ottoRed-600 text-base"></i> Pronunciation & Real Language
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed">${session.everydayEnglish}</p>
+          </div>
+          <div class="bg-blue-50/50 border border-blue-200 rounded-xl p-4">
+            <div class="text-xs font-extrabold text-navy-900 uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+              <i class="ph ph-pen-nib text-navy-900 text-base"></i> Writing Skill & Task
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed">${session.writingTask}</p>
+          </div>
+        </div>
+
+        <div class="bg-blue-50/60 border border-blue-200 rounded-xl p-4">
+          <div class="text-xs font-extrabold text-navy-900 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+            <i class="ph ph-video-camera text-navy-900 text-base"></i> Reading, TED Talks & Video Journal
+          </div>
+          <p class="text-xs text-slate-700 leading-relaxed">${session.activity}</p>
+        </div>
+
+        <div class="border-t border-slate-200 pt-4">
+          <div class="flex justify-between items-center mb-1.5">
+            <label for="session-notes-textarea" class="text-xs font-extrabold text-navy-900 uppercase tracking-wider">
+              Cuaderno de Apuntes del Estudiante ${user ? `(${user.email})` : '(Inicia sesión para guardar)'}
+            </label>
+            ${user ? `<button type="button" onclick="window.saveSessionNote('${session.id}')" class="text-xs font-bold text-ottoRed-600 hover:underline">Guardar apuntes</button>` : ''}
+          </div>
+          <textarea id="session-notes-textarea" rows="3" placeholder="${user ? 'Escribe aquí vocabulario nuevo, ejemplos o dudas de esta unidad...' : 'Inicia sesión con tu correo electrónico para guardar tus apuntes personales...'}" ${!user ? 'disabled' : ''} class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-navy-900 disabled:bg-slate-100 disabled:text-slate-400">${existingNote}</textarea>
+        </div>
+      `;
+
+      const footer = document.getElementById('session-modal-footer');
+      if (!user) {
+        footer.innerHTML = `
+          <div class="text-xs text-slate-600">
+            <i class="ph ph-lock-simple text-ottoRed-600"></i> Inicia sesión con tu correo para registrar esta clase en tu historial.
+          </div>
+          <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+            <button type="button" onclick="window.closeSessionModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 transition">
+              Cerrar
+            </button>
+            <button type="button" onclick="window.closeSessionModal(); window.openAuthModal('login');" class="px-4 py-2 rounded-xl bg-navy-900 text-white text-xs font-bold hover:bg-ottoRed-600 transition">
+              Iniciar Sesión para Grabar
+            </button>
+          </div>
+        `;
+      } else {
+        footer.innerHTML = `
+          <div class="text-xs text-slate-600">
+            ${isCompleted
+              ? `<span class="text-emerald-700 font-bold"><i class="ph-fill ph-check-circle"></i> Clase completada el ${completionRecord.completedAt}</span>`
+              : `<span>Estado actual: <strong>Pendiente de completar</strong></span>`
+            }
+          </div>
+          <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+            <button type="button" onclick="window.closeSessionModal()" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-100 transition">
+              Cerrar
+            </button>
+            <button type="button" onclick="window.toggleSessionCompletion('${session.id}')" class="px-4 py-2.5 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 shadow-sm ${
+              isCompleted
+                ? 'bg-slate-200 text-navy-900 hover:bg-slate-300'
+                : 'bg-ottoRed-600 text-white hover:bg-ottoRed-700'
+            }">
+              <i class="ph ${isCompleted ? 'ph-arrow-counter-clockwise' : 'ph-check-circle'} text-base"></i>
+              ${isCompleted ? 'Desmarcar Sesión' : 'Marcar Sesión como Completada'}
+            </button>
+          </div>
+        `;
+      }
+
+      document.getElementById('session-modal').classList.remove('hidden');
+    };
+
+    window.closeSessionModal = function() {
+      const modal = document.getElementById('session-modal');
+      if (modal) modal.classList.add('hidden');
+      state.activeSessionModalId = null;
+    };
+
+    window.saveSessionNote = function(sessionId) {
+      const user = getCurrentUser();
+      if (!user) return;
+      const textarea = document.getElementById('session-notes-textarea');
+      if (!textarea) return;
+
+      if (!user.notes) user.notes = {};
+      user.notes[sessionId] = textarea.value;
+      saveUsersToStorage();
+      renderActiveLevelContent();
+      showToast('Apuntes guardados en tu cuenta.', 'success');
+    };
+
+    window.toggleSessionCompletion = function(sessionId) {
+      const user = getCurrentUser();
+      if (!user) {
+        window.openAuthModal('login');
+        return;
+      }
+
+      const textarea = document.getElementById('session-notes-textarea');
+      if (textarea) {
+        if (!user.notes) user.notes = {};
+        user.notes[sessionId] = textarea.value;
+      }
+
+      if (!user.completedSessions) user.completedSessions = {};
+
+      if (user.completedSessions[sessionId]) {
+        delete user.completedSessions[sessionId];
+        showToast(`Sesión ${sessionId} marcada como pendiente.`, 'info');
+      } else {
+        const now = new Date();
+        const timestamp = `${now.toLocaleDateString('es-PE')} ${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+        user.completedSessions[sessionId] = { completedAt: timestamp };
+        showToast(`¡Excelente! ${sessionId} grabada en el historial de ${user.email}.`, 'success');
+      }
+
+      saveUsersToStorage();
+      renderAll();
+      window.openSessionModal(sessionId);
+    };
+
+    // -----------------------------------------------------------------------
+    // 6. UTILIDADES (TABLA DE EQUIVALENCIAS, EXPORTAR JSON, NOTIFICACIONES)
+    // -----------------------------------------------------------------------
+    window.toggleBenchmarkModal = function() {
+      const modal = document.getElementById('benchmark-modal');
+      if (modal) modal.classList.toggle('hidden');
+    };
+
+    window.exportUserProgress = function() {
+      const user = getCurrentUser();
+      if (!user) return;
+
+      const exportData = {
+        academy: 'OTTO',
+        studentName: user.name,
+        studentEmail: user.email,
+        exportedAt: new Date().toISOString(),
+        totalCompleted: Object.keys(user.completedSessions || {}).length,
+        completedSessions: user.completedSessions || {},
+        notes: user.notes || {}
+      };
+
+      const dataStr = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(exportData, null, 2));
+      const downloadAnchor = document.createElement('a');
+      downloadAnchor.setAttribute('href', dataStr);
+      downloadAnchor.setAttribute('download', `OTTO_Progreso_${user.email.replace(/[^a-z0-9]/gi, '_')}.json`);
+      document.body.appendChild(downloadAnchor);
+      downloadAnchor.click();
+      downloadAnchor.remove();
+      showToast('Respaldo JSON descargado correctamente.', 'success');
+    };
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+
+      const colors = {
+        success: 'bg-navy-900 text-white border-ottoRed-600',
+        error: 'bg-ottoRed-700 text-white border-ottoRed-500',
+        info: 'bg-navy-900 text-white border-slate-700'
+      };
+      const icons = {
+        success: 'ph-check-circle text-emerald-400',
+        error: 'ph-warning-circle text-white',
+        info: 'ph-info text-ottoRed-500'
+      };
+
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl border shadow-xl text-xs font-medium fade-in ${colors[type] || colors.info}`;
+      toast.innerHTML = `<i class="ph-fill ${icons[type] || icons.info} text-base"></i><span>${message}</span>`;
+
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => toast.remove(), 300);
+      }, 3500);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
